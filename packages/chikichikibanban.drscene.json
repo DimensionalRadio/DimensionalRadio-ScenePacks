@@ -1,0 +1,35 @@
+{
+  "SchemaVersion": 1,
+  "Name": "チキチキバンバン",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "《派对咖孔明》OP《チキチキバンバン》（QUEENDOM）专属单曲场景。",
+  "ExportedAt": "2026-12-27T23:42:28.303476+08:00",
+  "Works": [
+    {
+      "Name": "チキチキバンバン",
+      "OriginalName": "",
+      "Aliases": [],
+      "Tracks": [
+        {
+          "Title": "チキチキバンバン (chikichikibanban)",
+          "Artist": "QUEENDOM",
+          "Album": "チキチキバンバン",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "チキチキバンバン (chikichikibanban)",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1tF411L7S8",
+          "BoundTrackTitles": [
+            "チキチキバンバン (chikichikibanban)"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "SchemaVersion": 1,
+  "Name": "チェリーポップ (Cherry Pop)",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "DECO*27 × 初音未来《チェリーポップ (Cherry Pop)》专属单曲场景。",
+  "ExportedAt": "2026-12-27T23:42:41.3555047+08:00",
+  "Works": [
+    {
+      "Name": "チェリーポップ (Cherry Pop)",
+      "OriginalName": "",
+      "Aliases": [],
+      "Tracks": [
+        {
+          "Title": "チェリーポップ (Cherry Pop)",
+          "Artist": "DECO*27 (デコ・ニーナ)",
+          "Album": "チェリーポップ (Cherry Pop)",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "チェリーポップ (Cherry Pop)",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1vxbQztE11",
+          "BoundTrackTitles": [
+            "チェリーポップ (Cherry Pop)"
+          ]
+        }
+      ]
+    }
+  ]
+}

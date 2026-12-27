@@ -1,0 +1,35 @@
+{
+  "SchemaVersion": 1,
+  "Name": "ライトダンス (光之舞)",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "鱼韵（sakanaction）《ライトダンス (光之舞)》× 轻音少女 MAD 专属单曲场景。",
+  "ExportedAt": "2026-12-27T23:42:46.9393886+08:00",
+  "Works": [
+    {
+      "Name": "シンシロ (Shinshiro)",
+      "OriginalName": "",
+      "Aliases": [],
+      "Tracks": [
+        {
+          "Title": "ライトダンス (光之舞)",
+          "Artist": "sakanaction (サカナクション)",
+          "Album": "シンシロ (Shinshiro)",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "ライトダンス (光之舞)",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1bJSxzFE4e",
+          "BoundTrackTitles": [
+            "ライトダンス (光之舞)"
+          ]
+        }
+      ]
+    }
+  ]
+}

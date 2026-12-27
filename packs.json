@@ -19,6 +19,63 @@
         "动漫",
         "催泪"
       ]
+    },
+    {
+      "id": "chikichikibanban",
+      "name": "チキチキバンバン",
+      "description": "《派对咖孔明》OP《チキチキバンバン》（QUEENDOM）专属单曲场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/chikichikibanban.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/chikichikibanban.drscene.json",
+      "size": 954,
+      "md5": "4b611d9d1f71bae386baeebea723b98b",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "派对咖孔明",
+        "单曲"
+      ]
+    },
+    {
+      "id": "cherry-pop",
+      "name": "チェリーポップ (Cherry Pop)",
+      "description": "DECO*27 × 初音未来《チェリーポップ (Cherry Pop)》专属单曲场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/cherry-pop.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/cherry-pop.drscene.json",
+      "size": 974,
+      "md5": "488dfcd32026564d808ce9aa1a18be9b",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "Vocaloid",
+        "初音未来",
+        "单曲"
+      ]
+    },
+    {
+      "id": "light-dance",
+      "name": "ライトダンス (光之舞)",
+      "description": "鱼韵（sakanaction）《ライトダンス (光之舞)》× 轻音少女 MAD 专属单曲场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/light-dance.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/light-dance.drscene.json",
+      "size": 961,
+      "md5": "f41b08a7d3cd3d2914996a985cf9ff6f",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "轻音少女",
+        "单曲"
+      ]
     }
   ]
 }
