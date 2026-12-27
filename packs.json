@@ -10,7 +10,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/key-tears-collection.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/key-tears-collection.drscene.json",
       "size": 7149,
-      "md5": "a2747964240af6117d8430524005a208",
+      "sha256": "22adb2f1facf50867c31711339e8d5063ae63764f11ee234b7db94a8e0cea41e",
       "workCount": 1,
       "sceneCount": 13,
       "tags": [
@@ -18,7 +18,8 @@
         "Key社",
         "动漫",
         "催泪"
-      ]
+      ],
+      "md5": "a2747964240af6117d8430524005a208"
     },
     {
       "id": "chikichikibanban",
@@ -30,14 +31,15 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/chikichikibanban.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/chikichikibanban.drscene.json",
       "size": 954,
-      "md5": "4b611d9d1f71bae386baeebea723b98b",
+      "sha256": "18f6a13950b86338c314b9ba2521ea51944e8a6d16231db790100e48d2f4f1d1",
       "workCount": 1,
       "sceneCount": 1,
       "tags": [
         "动漫",
         "派对咖孔明",
         "单曲"
-      ]
+      ],
+      "md5": "4b611d9d1f71bae386baeebea723b98b"
     },
     {
       "id": "cherry-pop",
@@ -49,14 +51,15 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/cherry-pop.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/cherry-pop.drscene.json",
       "size": 974,
-      "md5": "488dfcd32026564d808ce9aa1a18be9b",
+      "sha256": "dc6a3ed528f01ae08dfbc0cdfc9431066c3d0ac271128a62d38b2e336bc98248",
       "workCount": 1,
       "sceneCount": 1,
       "tags": [
         "Vocaloid",
         "初音未来",
         "单曲"
-      ]
+      ],
+      "md5": "488dfcd32026564d808ce9aa1a18be9b"
     },
     {
       "id": "light-dance",
@@ -68,14 +71,15 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/light-dance.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/light-dance.drscene.json",
       "size": 961,
-      "md5": "f41b08a7d3cd3d2914996a985cf9ff6f",
+      "sha256": "64c747e523de5cd12a9565a3c37659218663efd02a9f07264b0dfcf985005f25",
       "workCount": 1,
       "sceneCount": 1,
       "tags": [
         "动漫",
         "轻音少女",
         "单曲"
-      ]
+      ],
+      "md5": "f41b08a7d3cd3d2914996a985cf9ff6f"
     },
     {
       "id": "sora-no-otoshimono",
@@ -87,7 +91,7 @@
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/sora-no-otoshimono.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/sora-no-otoshimono.drscene.json",
       "size": 4831,
-      "md5": "0640598baa9d0182687f275624f30b9a",
+      "sha256": "1200172bb4647fc352cdfe41f9d0303b376828bb1d3a2ffcc071ff28ae6020e5",
       "workCount": 1,
       "sceneCount": 7,
       "tags": [
@@ -95,7 +99,8 @@
         "动漫",
         "天降之物",
         "合集"
-      ]
+      ],
+      "md5": "0640598baa9d0182687f275624f30b9a"
     }
   ]
 }
