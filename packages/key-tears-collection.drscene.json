@@ -1,0 +1,229 @@
+{
+  "SchemaVersion": 1,
+  "Name": "Key 社催泪精选",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录 AIR、Kanon、CLANNAD、智代 After、Little Busters!、Angel Beats!、Rewrite、Charlotte、Summer Pockets 等 13 首 Key 社经典名曲与专属场景。",
+  "ExportedAt": "2026-12-27T22:02:43.1992425+08:00",
+  "Works": [
+    {
+      "Name": "Key 社催泪精选",
+      "OriginalName": "",
+      "Aliases": [],
+      "Tracks": [
+        {
+          "Title": "Bravely You (勇敢的你)",
+          "Artist": "VISUAL ARTS/Key Sounds Label (キー・サウンズ・レーベル)/Lia (りあ)",
+          "Album": "Bravely You / 灼け落ちない翼 (勇敢的你 / 燃烧未落的羽翼)",
+          "Aliases": []
+        },
+        {
+          "Title": "Last regrets (Full Chorus Ver.)",
+          "Artist": "VISUAL ARTS/Key/彩菜",
+          "Album": "Kanon ORIGINAL SOUNDTRACK",
+          "Aliases": []
+        },
+        {
+          "Title": "Light colors",
+          "Artist": "Lia & VISUAL ARTS / Key — Anime 'Kaginado' Original Soundtrack",
+          "Album": "Lia & LIA COLLECTION ALBUM -Special Limited BOX-",
+          "Aliases": []
+        },
+        {
+          "Title": "Little Busters!",
+          "Artist": "Rita, VISUAL ARTS / Key",
+          "Album": "游戏《Little Busters!》OP专辑 (『リトルバスターズ!』マキシシングル)",
+          "Aliases": []
+        },
+        {
+          "Title": "My Soul, Your Beats!",
+          "Artist": "VISUAL ARTS",
+          "Album": "My Soul, Your Beats!/Brave Song",
+          "Aliases": []
+        },
+        {
+          "Title": "Philosophyz",
+          "Artist": "VISUAL ARTS/Key Sounds Label (キー・サウンズ・レーベル)/水谷瑠奈 (みずたに るな)",
+          "Album": "Rewrite Original SoundTrack",
+          "Aliases": []
+        },
+        {
+          "Title": "だんご大家族",
+          "Artist": "VISUAL ARTS、Key Sounds Label、茶太",
+          "Album": "Mag mell／团子大家族 (メグメル/だんご大家族)",
+          "Aliases": []
+        },
+        {
+          "Title": "アスタロア",
+          "Artist": "VISUAL ARTS/Key/铃木木乃美 (鈴木このみ)",
+          "Album": "Summer Pockets REFLECTION BLUE「アスタロア / 青き此方 / 夏の砂時計」",
+          "Aliases": []
+        },
+        {
+          "Title": "アルカテイル (Alka Tale)",
+          "Artist": "VISUAL ARTS/Key Sounds Label (キー・サウンズ・レーベル)/铃木木乃美 (鈴木このみ)",
+          "Album": "PCゲーム『Summer Pockets』オープニングテーマ「アルカテイル」",
+          "Aliases": []
+        },
+        {
+          "Title": "一番の宝物 (最珍贵的宝物) (Yui final ver.)",
+          "Artist": "LiSA",
+          "Album": "一番の宝物～Yui final ver.～",
+          "Aliases": []
+        },
+        {
+          "Title": "時を刻む唄 (铭刻时间的歌)",
+          "Artist": "Lia",
+          "Album": "時を刻む唄/TORCH (铭刻时间之歌/TORCH)",
+          "Aliases": [
+            "铭刻时间的歌"
+          ]
+        },
+        {
+          "Title": "灼け落ちない翼 (燃烧未落的羽翼)",
+          "Artist": "VISUAL ARTS",
+          "Album": "Bravely You / 灼け落ちない翼",
+          "Aliases": []
+        },
+        {
+          "Title": "鳥の詩",
+          "Artist": "Lia (りあ), VISUAL ARTS / Key",
+          "Album": "AIR Original SoundTrack",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "Bravely You",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1jr4y1A7SY",
+          "BoundTrackTitles": [
+            "Bravely You (勇敢的你)"
+          ]
+        },
+        {
+          "Name": "Last regrets",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1xK411U7xc",
+          "BoundTrackTitles": [
+            "Last regrets (Full Chorus Ver.)"
+          ]
+        },
+        {
+          "Name": "Light colors",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1qeQ4BvExN",
+          "BoundTrackTitles": [
+            "Light colors"
+          ]
+        },
+        {
+          "Name": "Little Busters!",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1AL4y1F7zg",
+          "BoundTrackTitles": [
+            "Little Busters!"
+          ]
+        },
+        {
+          "Name": "My Soul, Your Beats!",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1X44y1C7Sp",
+          "BoundTrackTitles": [
+            "My Soul, Your Beats!"
+          ]
+        },
+        {
+          "Name": "Philosophyz",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1XJ4m1G7FN",
+          "BoundTrackTitles": [
+            "Philosophyz"
+          ]
+        },
+        {
+          "Name": "だんご大家族",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1S34y1X7yv",
+          "BoundTrackTitles": [
+            "だんご大家族"
+          ]
+        },
+        {
+          "Name": "アスタロア",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1zR4y1t7R2",
+          "BoundTrackTitles": [
+            "アスタロア"
+          ]
+        },
+        {
+          "Name": "アルカテイル",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1hAVKzQEqz",
+          "BoundTrackTitles": [
+            "アルカテイル (Alka Tale)"
+          ]
+        },
+        {
+          "Name": "一番の宝物",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1FL4y1p7GA",
+          "BoundTrackTitles": [
+            "一番の宝物 (最珍贵的宝物) (Yui final ver.)"
+          ]
+        },
+        {
+          "Name": "時を刻む唄",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Qi4y157UR",
+          "BoundTrackTitles": [
+            "時を刻む唄 (铭刻时间的歌)"
+          ]
+        },
+        {
+          "Name": "灼け落ちない翼",
+          "ResourceType": "Web",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:tomori-nao-parallax",
+          "BoundTrackTitles": [
+            "灼け落ちない翼 (燃烧未落的羽翼)"
+          ]
+        },
+        {
+          "Name": "鳥の詩",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1dv411h7Uk",
+          "BoundTrackTitles": [
+            "鳥の詩"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,24 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "key-tears-collection",
+      "name": "Key 社催泪精选",
+      "description": "收录 AIR、Kanon、CLANNAD、智代 After、Little Busters!、Angel Beats!、Rewrite、Charlotte、Summer Pockets 等 13 首 Key 社经典名曲与专属场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-27",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/key-tears-collection.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/key-tears-collection.drscene.json",
+      "size": 7149,
+      "md5": "a2747964240af6117d8430524005a208",
+      "workCount": 1,
+      "sceneCount": 13,
+      "tags": [
+        "推荐",
+        "Key社",
+        "动漫",
+        "催泪"
+      ]
+    }
+  ]
 }
