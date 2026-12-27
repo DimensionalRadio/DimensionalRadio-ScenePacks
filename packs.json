@@ -76,6 +76,26 @@
         "轻音少女",
         "单曲"
       ]
+    },
+    {
+      "id": "sora-no-otoshimono",
+      "name": "天降之物",
+      "description": "收录《Ring My Bell》《fallen down》《ハートの確率》《ERASE》《初恋》《踊り子》《always smiling》等 7 首《天降之物》经典名曲与专属场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-28",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/sora-no-otoshimono.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/sora-no-otoshimono.drscene.json",
+      "size": 4831,
+      "md5": "0640598baa9d0182687f275624f30b9a",
+      "workCount": 1,
+      "sceneCount": 7,
+      "tags": [
+        "推荐",
+        "动漫",
+        "天降之物",
+        "合集"
+      ]
     }
   ]
 }

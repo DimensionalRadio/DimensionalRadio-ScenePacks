@@ -1,0 +1,131 @@
+{
+  "SchemaVersion": 1,
+  "Name": "天降之物",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《Ring My Bell》《fallen down》《ハートの確率》《ERASE》《初恋》《踊り子》《always smiling》等 7 首《天降之物》经典名曲与专属场景。",
+  "ExportedAt": "2026-12-28T00:04:21.3316419+08:00",
+  "Works": [
+    {
+      "Name": "天降之物",
+      "OriginalName": "",
+      "Aliases": [],
+      "Tracks": [
+        {
+          "Title": "ERASE (Main Vocal Saori)",
+          "Artist": "blue drops",
+          "Album": "そらのおとしもの ~エターナル・イカロス~ そらのおとしものFinal 永遠の私の鳥籠(エターナルマイマスター)上映記念アルバム (天降之物 ~永远的伊卡洛斯~ 天降之物Final：永远的我的鸟笼 上映纪念专辑)",
+          "Aliases": []
+        },
+        {
+          "Title": "Ring My Bell",
+          "Artist": "blue drops",
+          "Album": "Ring My Bell",
+          "Aliases": []
+        },
+        {
+          "Title": "always smiling 〜そらのおとしもの〜 (总是微笑 〜天降之物〜)",
+          "Artist": "Blue Drops",
+          "Album": "「パチスロ そらのおとしものフォルテ」登場記念 そらのおとしもの オリジナル・ソング・コレクション (《老虎机 天降之物之Forte》登场纪念 天降之物 原声歌曲收藏)",
+          "Aliases": []
+        },
+        {
+          "Title": "fallen down",
+          "Artist": "早見沙織",
+          "Album": "そらのおとしもの ~エターナル・イカロス~ そらのおとしものFinal 永遠の私の鳥籠(エターナルマイマスター)上映記念アルバム (天降之物 ~永远的伊卡洛斯~ 天降之物Final：永远的我的鸟笼 上映纪念专辑)",
+          "Aliases": []
+        },
+        {
+          "Title": "ハートの確率 (心之概率)",
+          "Artist": "blue drops",
+          "Album": "TVアニメ 天降之物F - OP主题歌 - ハートの确率 (TV动画  天降之物F 片头曲  心的概率)",
+          "Aliases": []
+        },
+        {
+          "Title": "初恋 (First Love) (エンディング Ver.9.0|フルコーラス)",
+          "Artist": "早见沙织 (はやみ さおり)",
+          "Album": "TVアニメ そらのおとしもの エンディングテーマ コレクション (TV动画  天降之物  片尾曲专辑)",
+          "Aliases": []
+        },
+        {
+          "Title": "踊り子 (舞女)",
+          "Artist": "早見沙織 (はやみ さおり)/高垣彩阳 (たかがき あやひ)",
+          "Album": "そらのおとしものf（フォルテ） “今年も”エンディング・テーマ・コレクション",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "fallen down",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1cN411r7g5",
+          "BoundTrackTitles": [
+            "fallen down"
+          ]
+        },
+        {
+          "Name": "ERASE",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV12b411b7e9",
+          "BoundTrackTitles": [
+            "ERASE (Main Vocal Saori)"
+          ]
+        },
+        {
+          "Name": "Ring My Bell",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV18PDQYfEQn",
+          "BoundTrackTitles": [
+            "Ring My Bell"
+          ]
+        },
+        {
+          "Name": "always smiling 〜そらのおとしもの〜",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1KsZUYPE53",
+          "BoundTrackTitles": [
+            "always smiling 〜そらのおとしもの〜 (总是微笑 〜天降之物〜)"
+          ]
+        },
+        {
+          "Name": "ハートの確率",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV19arcYNEJB",
+          "BoundTrackTitles": [
+            "ハートの確率 (心之概率)"
+          ]
+        },
+        {
+          "Name": "初恋",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1GU3q6sEct",
+          "BoundTrackTitles": [
+            "初恋 (First Love) (エンディング Ver.9.0|フルコーラス)"
+          ]
+        },
+        {
+          "Name": "踊り子",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Pv4y1G752",
+          "BoundTrackTitles": [
+            "踊り子 (舞女)"
+          ]
+        }
+      ]
+    }
+  ]
+}
