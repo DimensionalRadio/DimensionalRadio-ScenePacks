@@ -8,9 +8,10 @@
 
 ```text
 DimensionalRadio-ScenePacks/
-├── packs.json    # 在线场景套装清单
-├── covers/       # 套装预览封面（推荐 16:9）
-└── packages/     # .drpack / .json 套装文件
+├── packs.json      # 在线场景套装清单
+├── packs.json.sig  # 清单签名文件
+├── covers/         # 套装预览封面（推荐 16:9）
+└── packages/       # .drpack / .json 套装文件
 ```
 
 ## `packs.json` 格式
@@ -28,7 +29,8 @@ DimensionalRadio-ScenePacks/
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/demo-pack.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/demo-pack.drpack",
       "size": 123456,
-      "md5": "小写 32 位 MD5",
+      "sha256": "小写 64 位 SHA-256（主校验字段）",
+      "md5": "小写 32 位 MD5（兼容保留）",
       "workCount": 1,
       "sceneCount": 2,
       "tags": ["推荐"]
