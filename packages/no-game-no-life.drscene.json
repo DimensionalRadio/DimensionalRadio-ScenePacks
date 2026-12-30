@@ -1,0 +1,56 @@
+{
+  "SchemaVersion": 1,
+  "Name": "游戏人生",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《This game》《THERE IS A REASON》2 首《游戏人生》与剧场版《Zero》完整版主题曲剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "游戏人生",
+      "OriginalName": "ノーゲーム・ノーライフ",
+      "Aliases": [
+        "No Game No Life",
+        "游戏人生 Zero"
+      ],
+      "Tracks": [
+        {
+          "Title": "This game",
+          "Artist": "鈴木このみ",
+          "Album": "This game",
+          "Aliases": [
+            "铃木木乃美"
+          ]
+        },
+        {
+          "Title": "THERE IS A REASON",
+          "Artist": "鈴木このみ",
+          "Album": "THERE IS A REASON",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "This game（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Pv411H7tD",
+          "BoundTrackTitles": [
+            "This game"
+          ]
+        },
+        {
+          "Name": "THERE IS A REASON（剧场版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1bq4y1g7RX",
+          "BoundTrackTitles": [
+            "THERE IS A REASON"
+          ]
+        }
+      ]
+    }
+  ]
+}

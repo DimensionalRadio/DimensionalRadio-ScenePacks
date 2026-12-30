@@ -1,0 +1,57 @@
+{
+  "SchemaVersion": 1,
+  "Name": "魔法少女小圆",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《コネクト (Connect)》《Magia》2 首《魔法少女小圆》完整版 OP/ED 剧本级加长剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "魔法少女小圆",
+      "OriginalName": "魔法少女まどか☆マギカ",
+      "Aliases": [
+        "魔圆",
+        "Madoka Magica"
+      ],
+      "Tracks": [
+        {
+          "Title": "コネクト",
+          "Artist": "ClariS",
+          "Album": "コネクト",
+          "Aliases": [
+            "Connect",
+            "连接"
+          ]
+        },
+        {
+          "Title": "Magia",
+          "Artist": "Kalafina",
+          "Album": "Magia",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "コネクト（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Eb4y1d7hD",
+          "BoundTrackTitles": [
+            "コネクト"
+          ]
+        },
+        {
+          "Name": "Magia（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1n5411D77G",
+          "BoundTrackTitles": [
+            "Magia"
+          ]
+        }
+      ]
+    }
+  ]
+}

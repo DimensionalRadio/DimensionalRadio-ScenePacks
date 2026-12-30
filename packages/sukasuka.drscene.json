@@ -1,0 +1,41 @@
+{
+  "SchemaVersion": 1,
+  "Name": "末日时在做什么？",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《末日时在做什么？有没有空？可以来拯救吗？》插曲《Scarborough Fair》完整版剧本级加长剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "末日时在做什么？有没有空？可以来拯救吗？",
+      "OriginalName": "終末なにしてますか？忙しいですか？救ってもらっていいですか？",
+      "Aliases": [
+        "末日三问",
+        "珂朵莉",
+        "SukaSuka"
+      ],
+      "Tracks": [
+        {
+          "Title": "Scarborough Fair",
+          "Artist": "山田タマル",
+          "Album": "青い記憶",
+          "Aliases": [
+            "斯卡布罗集市"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "Scarborough Fair（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1hM4y1g71J",
+          "BoundTrackTitles": [
+            "Scarborough Fair"
+          ]
+        }
+      ]
+    }
+  ]
+}

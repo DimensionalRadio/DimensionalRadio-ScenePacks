@@ -1,0 +1,70 @@
+{
+  "SchemaVersion": 1,
+  "Name": "Re：从零开始的异世界生活",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《Realize》《Long shot》《Memento》3 首《Re：从零开始的异世界生活》第二季完整版 OP/ED 剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "Re：从零开始的异世界生活",
+      "OriginalName": "Re:ゼロから始める異世界生活",
+      "Aliases": [
+        "Re0",
+        "从零开始的异世界生活"
+      ],
+      "Tracks": [
+        {
+          "Title": "Realize",
+          "Artist": "鈴木このみ",
+          "Album": "Realize",
+          "Aliases": []
+        },
+        {
+          "Title": "Long shot",
+          "Artist": "前島麻由",
+          "Album": "Long shot",
+          "Aliases": []
+        },
+        {
+          "Title": "Memento",
+          "Artist": "nonoc",
+          "Album": "Memento",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "Realize（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1MT4y1Z7g1",
+          "BoundTrackTitles": [
+            "Realize"
+          ]
+        },
+        {
+          "Name": "Long shot（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1G34y1i7R2",
+          "BoundTrackTitles": [
+            "Long shot"
+          ]
+        },
+        {
+          "Name": "Memento（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Qf4y1T7yt",
+          "BoundTrackTitles": [
+            "Memento"
+          ]
+        }
+      ]
+    }
+  ]
+}

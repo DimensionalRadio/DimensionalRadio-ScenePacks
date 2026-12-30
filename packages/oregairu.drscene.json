@@ -1,0 +1,61 @@
+{
+  "SchemaVersion": 1,
+  "Name": "我的青春恋爱物语果然有问题",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《ユキトキ (雪融)》《春擬き》2 首春物第一、二季完整版 OP 剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "我的青春恋爱物语果然有问题",
+      "OriginalName": "やはり俺の青春ラブコメはまちがっている。",
+      "Aliases": [
+        "春物",
+        "大春物",
+        "Oregairu"
+      ],
+      "Tracks": [
+        {
+          "Title": "ユキトキ",
+          "Artist": "やなぎなぎ",
+          "Album": "ユキトキ",
+          "Aliases": [
+            "雪融",
+            "Yukitoki"
+          ]
+        },
+        {
+          "Title": "春擬き",
+          "Artist": "やなぎなぎ",
+          "Album": "春擬き",
+          "Aliases": [
+            "春拟",
+            "Harumodoki"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "春擬き（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Ta4y1e7CA",
+          "BoundTrackTitles": [
+            "春擬き"
+          ]
+        },
+        {
+          "Name": "ユキトキ（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV14K411H71L",
+          "BoundTrackTitles": [
+            "ユキトキ"
+          ]
+        }
+      ]
+    }
+  ]
+}

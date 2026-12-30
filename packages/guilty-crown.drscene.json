@@ -1,0 +1,37 @@
+{
+  "SchemaVersion": 1,
+  "Name": "罪恶王冠",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录 supercell《My Dearest》完整版 OP1 剧本级加长剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "罪恶王冠",
+      "OriginalName": "ギルティクラウン",
+      "Aliases": [
+        "Guilty Crown"
+      ],
+      "Tracks": [
+        {
+          "Title": "My Dearest",
+          "Artist": "supercell",
+          "Album": "My Dearest",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "My Dearest（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1i541197wk",
+          "BoundTrackTitles": [
+            "My Dearest"
+          ]
+        }
+      ]
+    }
+  ]
+}

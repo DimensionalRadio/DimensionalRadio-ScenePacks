@@ -1,10 +1,10 @@
 {
   "SchemaVersion": 1,
-  "Name": "某科学的超电磁炮 · 学园都市",
+  "Name": "某科学的超电磁炮",
   "Author": "次元电台",
   "Version": "1.0.0",
-  "Description": "联动壁纸中心 4K《昼夜交替的学园都市》，收录《only my railgun》《LEVEL5-judgelight-》《sister's noise》《final phase》《PSI-missing》等炮姐/魔禁名曲。",
-  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Description": "收录 PCS Studio 制作的《only my railgun》《sister's noise》《final phase》《Stand Still》4 支完整版 OP/ED 剧本级剪辑，并联动壁纸中心 4K《昼夜交替的学园都市》。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
   "Works": [
     {
       "Name": "某科学的超电磁炮",
@@ -22,14 +22,6 @@
           "Aliases": []
         },
         {
-          "Title": "LEVEL5-judgelight-",
-          "Artist": "fripSide",
-          "Album": "LEVEL5-judgelight-",
-          "Aliases": [
-            "LEVEL5 -judgelight-"
-          ]
-        },
-        {
           "Title": "sister's noise",
           "Artist": "fripSide",
           "Album": "sister's noise",
@@ -42,25 +34,70 @@
           "Aliases": []
         },
         {
-          "Title": "PSI-missing",
-          "Artist": "川田まみ",
-          "Album": "PSI-missing",
+          "Title": "Stand Still",
+          "Artist": "井口裕香",
+          "Album": "Grow Slowly",
           "Aliases": []
+        },
+        {
+          "Title": "LEVEL5-judgelight-",
+          "Artist": "fripSide",
+          "Album": "LEVEL5-judgelight-",
+          "Aliases": [
+            "LEVEL5 -judgelight-",
+            "PSI-missing"
+          ]
         }
       ],
       "Scenes": [
         {
-          "Name": "昼夜交替的学园都市",
+          "Name": "only my railgun（完整版）",
           "ResourceType": "Video",
           "IsDefault": true,
           "IsEnabled": true,
+          "SourceRef": "BV1tp4y1k7W9",
+          "BoundTrackTitles": [
+            "only my railgun"
+          ]
+        },
+        {
+          "Name": "sister's noise（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Hr4y1F7Q8",
+          "BoundTrackTitles": [
+            "sister's noise"
+          ]
+        },
+        {
+          "Name": "final phase（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1kB4y1M7Cz",
+          "BoundTrackTitles": [
+            "final phase"
+          ]
+        },
+        {
+          "Name": "Stand Still（妹妹篇）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Hp4y167pW",
+          "BoundTrackTitles": [
+            "Stand Still"
+          ]
+        },
+        {
+          "Name": "昼夜交替的学园都市（4K）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
           "SourceRef": "wp:chuzhou-xueyuan-dushi",
           "BoundTrackTitles": [
-            "only my railgun",
-            "LEVEL5-judgelight-",
-            "sister's noise",
-            "final phase",
-            "PSI-missing"
+            "LEVEL5-judgelight-"
           ]
         }
       ]

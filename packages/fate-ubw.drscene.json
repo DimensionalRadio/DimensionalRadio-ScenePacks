@@ -1,0 +1,38 @@
+{
+  "SchemaVersion": 1,
+  "Name": "Fate/stay night [UBW]",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录 Aimer《Brave Shine》完整版 OP2 剧本级加长剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "Fate/stay night [UBW]",
+      "OriginalName": "Fate/stay night [Unlimited Blade Works]",
+      "Aliases": [
+        "Fate",
+        "UBW"
+      ],
+      "Tracks": [
+        {
+          "Title": "Brave Shine",
+          "Artist": "Aimer",
+          "Album": "Brave Shine",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "Brave Shine（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV17o4y1L74F",
+          "BoundTrackTitles": [
+            "Brave Shine"
+          ]
+        }
+      ]
+    }
+  ]
+}

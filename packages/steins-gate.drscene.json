@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 1,
+  "Name": "命运石之门",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《命运石之门》OP《Hacking to the Gate》完整版剧本级加长剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Works": [
+    {
+      "Name": "命运石之门",
+      "OriginalName": "STEINS;GATE",
+      "Aliases": [
+        "Steins;Gate",
+        "石头门"
+      ],
+      "Tracks": [
+        {
+          "Title": "Hacking to the Gate",
+          "Artist": "いとうかなこ",
+          "Album": "Hacking to the Gate",
+          "Aliases": [
+            "伊藤加奈子"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "Hacking to the Gate（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1og411G7VP",
+          "BoundTrackTitles": [
+            "Hacking to the Gate"
+          ]
+        }
+      ]
+    }
+  ]
+}

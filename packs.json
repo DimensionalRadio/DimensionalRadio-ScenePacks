@@ -293,23 +293,24 @@
     },
     {
       "id": "toaru-academy-city",
-      "name": "某科学的超电磁炮 · 学园都市",
-      "description": "联动壁纸中心 4K《昼夜交替的学园都市》，收录《only my railgun》《LEVEL5-judgelight-》《sister's noise》《final phase》《PSI-missing》等炮姐/魔禁名曲。",
+      "name": "某科学的超电磁炮",
+      "description": "收录 PCS Studio 制作的《only my railgun》《sister's noise》《final phase》《Stand Still》4 支完整版 OP/ED 剧本级剪辑，并联动壁纸中心 4K《昼夜交替的学园都市》。",
       "author": "次元电台",
       "version": "1.0.0",
       "date": "2026-12-31",
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/toaru-academy-city.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/toaru-academy-city.drscene.json",
-      "size": 1881,
-      "sha256": "1786616ea7c082f16fafb4151b8b2ce318475c7200e929655d17367cdb486763",
+      "size": 2901,
+      "sha256": "d899b5de7a7aaa676872290852c55a720d7940406089efba206dcd20184a76fa",
       "workCount": 1,
-      "sceneCount": 1,
+      "sceneCount": 5,
       "tags": [
+        "推荐",
         "动漫",
         "超电磁炮",
-        "4K"
+        "合集"
       ],
-      "md5": "022d7ff33b79e1eb6a88e0a51c599761"
+      "md5": "bdf32f578b4ac62eb505cf7d792229b5"
     },
     {
       "id": "atri-my-dear-moments",
@@ -350,6 +351,190 @@
         "千恋万花"
       ],
       "md5": "27fb241fa80b0ff471194ded49ccbe9e"
+    },
+    {
+      "id": "madoka-magica",
+      "name": "魔法少女小圆",
+      "description": "收录《コネクト (Connect)》《Magia》2 首《魔法少女小圆》完整版 OP/ED 剧本级加长剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/madoka-magica.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/madoka-magica.drscene.json",
+      "size": 1422,
+      "sha256": "2062418075c230df97fca988c9014a92b452beaf9efcbbf5017665ef980c880e",
+      "workCount": 1,
+      "sceneCount": 2,
+      "tags": [
+        "推荐",
+        "动漫",
+        "魔法少女小圆",
+        "合集"
+      ],
+      "md5": "6085e7dc4a2377e511c9e54797a02597"
+    },
+    {
+      "id": "no-game-no-life",
+      "name": "游戏人生",
+      "description": "收录《This game》《THERE IS A REASON》2 首《游戏人生》与剧场版《Zero》完整版主题曲剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/no-game-no-life.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/no-game-no-life.drscene.json",
+      "size": 1463,
+      "sha256": "a737e5a4a51130b2095c8fec8f743327e1d06feb92c64fd619f05e570c5f148a",
+      "workCount": 1,
+      "sceneCount": 2,
+      "tags": [
+        "推荐",
+        "动漫",
+        "游戏人生",
+        "合集"
+      ],
+      "md5": "1aa715dc19a9d4bdc00f33ede92dcd35"
+    },
+    {
+      "id": "re-zero",
+      "name": "Re：从零开始的异世界生活",
+      "description": "收录《Realize》《Long shot》《Memento》3 首《Re：从零开始的异世界生活》第二季完整版 OP/ED 剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/re-zero.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/re-zero.drscene.json",
+      "size": 1841,
+      "sha256": "400601619414bd40ec0d8f391f47fa2387d3f8d7139e54038675f4a758c73303",
+      "workCount": 1,
+      "sceneCount": 3,
+      "tags": [
+        "动漫",
+        "Re0",
+        "合集"
+      ],
+      "md5": "62a66700b6b5254f3baf589081abf482"
+    },
+    {
+      "id": "oregairu",
+      "name": "我的青春恋爱物语果然有问题",
+      "description": "收录《ユキトキ (雪融)》《春擬き》2 首春物第一、二季完整版 OP 剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/oregairu.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/oregairu.drscene.json",
+      "size": 1580,
+      "sha256": "cb23cbda16c73e7d14f59f3e4d43d0fd40cdd528f9442edb82d264b037bf44b3",
+      "workCount": 1,
+      "sceneCount": 2,
+      "tags": [
+        "动漫",
+        "春物",
+        "合集"
+      ],
+      "md5": "c35bf4b97cc74b568d614569a7256646"
+    },
+    {
+      "id": "steins-gate",
+      "name": "命运石之门",
+      "description": "收录《命运石之门》OP《Hacking to the Gate》完整版剧本级加长剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/steins-gate.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/steins-gate.drscene.json",
+      "size": 1001,
+      "sha256": "2c3366ce91dc4c0d72509e8c92d495ab21d97ac965f3b8dc81737867ae51cc1f",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "推荐",
+        "动漫",
+        "命运石之门",
+        "单曲"
+      ],
+      "md5": "6c36e1ca41c93cd342ae3bc58761a30b"
+    },
+    {
+      "id": "bocchi-the-rock",
+      "name": "孤独摇滚！",
+      "description": "收录结束乐队名曲《ギターと孤独と蒼い惑星 (吉他与孤独与蓝色星球)》完整版 Live AMV（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/bocchi-the-rock.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/bocchi-the-rock.drscene.json",
+      "size": 1173,
+      "sha256": "ae6b7a7fbffbcd19b8f88376adedde732bfe68d9d260807169a33b840f8a3a87",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "推荐",
+        "动漫",
+        "孤独摇滚",
+        "单曲"
+      ],
+      "md5": "038148b2e338bb0e2f44dcb638772f0b"
+    },
+    {
+      "id": "fate-ubw",
+      "name": "Fate/stay night [UBW]",
+      "description": "收录 Aimer《Brave Shine》完整版 OP2 剧本级加长剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/fate-ubw.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/fate-ubw.drscene.json",
+      "size": 922,
+      "sha256": "d79b3fa386921ee6fc45000eb755a477bfa26f1da4572220160ff5a85360b094",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "Fate",
+        "单曲"
+      ],
+      "md5": "9f5f03be8ca244db5634a743116e105a"
+    },
+    {
+      "id": "guilty-crown",
+      "name": "罪恶王冠",
+      "description": "收录 supercell《My Dearest》完整版 OP1 剧本级加长剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/guilty-crown.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/guilty-crown.drscene.json",
+      "size": 885,
+      "sha256": "47d64708a78bc4266db757b5e95c517d80ede04d9dcdc35bb5e84080eab4cff0",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "罪恶王冠",
+        "单曲"
+      ],
+      "md5": "9ce61d813c3b9682e534355adab7a443"
+    },
+    {
+      "id": "sukasuka",
+      "name": "末日时在做什么？",
+      "description": "收录《末日时在做什么？有没有空？可以来拯救吗？》插曲《Scarborough Fair》完整版剧本级加长剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/sukasuka.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/sukasuka.drscene.json",
+      "size": 1185,
+      "sha256": "12754cca1954fc153bde5c1307a75376da02b06655f6676dee74d81b51145409",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "催泪",
+        "单曲"
+      ],
+      "md5": "6ebfa919f7a4bfb2bad82efcf36433f7"
     }
   ]
 }
