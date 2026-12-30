@@ -1,0 +1,99 @@
+{
+  "SchemaVersion": 1,
+  "Name": "物语系列 · 经典名曲",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《恋爱循环》《白金DISCO》《君の知らない物語》《夕立方程式》4 首《化物语 / 伪物语 / 终物语》完整版 OP/ED 专属场景。",
+  "ExportedAt": "2026-12-31T05:16:12.513473+08:00",
+  "Works": [
+    {
+      "Name": "物语系列",
+      "OriginalName": "物語シリーズ",
+      "Aliases": [
+        "化物语",
+        "伪物语",
+        "终物语",
+        "Monogatari"
+      ],
+      "Tracks": [
+        {
+          "Title": "恋愛サーキュレーション",
+          "Artist": "花澤香菜",
+          "Album": "化物語",
+          "Aliases": [
+            "恋爱循环",
+            "Renai Circulation"
+          ]
+        },
+        {
+          "Title": "白金ディスコ",
+          "Artist": "井口裕香",
+          "Album": "偽物語",
+          "Aliases": [
+            "白金DISCO",
+            "Platinum Disco"
+          ]
+        },
+        {
+          "Title": "君の知らない物語",
+          "Artist": "supercell",
+          "Album": "君の知らない物語",
+          "Aliases": [
+            "你所不知道的故事",
+            "Kimi no Shiranai Monogatari"
+          ]
+        },
+        {
+          "Title": "夕立方程式",
+          "Artist": "井上麻里奈",
+          "Album": "終物語",
+          "Aliases": [
+            "Yuudachi Houteishiki"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "恋爱循环（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Lt41117vd",
+          "BoundTrackTitles": [
+            "恋愛サーキュレーション"
+          ]
+        },
+        {
+          "Name": "白金DISCO（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Ut411D7rY",
+          "BoundTrackTitles": [
+            "白金ディスコ"
+          ]
+        },
+        {
+          "Name": "君の知らない物語（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1ML411H727",
+          "BoundTrackTitles": [
+            "君の知らない物語"
+          ]
+        },
+        {
+          "Name": "夕立方程式（终物语）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1iAU3YnESa",
+          "BoundTrackTitles": [
+            "夕立方程式"
+          ]
+        }
+      ]
+    }
+  ]
+}

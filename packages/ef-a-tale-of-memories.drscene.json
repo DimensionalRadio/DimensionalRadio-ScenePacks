@@ -1,0 +1,54 @@
+{
+  "SchemaVersion": 1,
+  "Name": "悠久之翼",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录 ELISA 演唱的《euphoric field》《ebullient future》2 首《悠久之翼》第一、二季完整版 OP 剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:16:12.513473+08:00",
+  "Works": [
+    {
+      "Name": "悠久之翼",
+      "OriginalName": "ef - a tale of memories.",
+      "Aliases": [
+        "ef",
+        "ef - a tale of melodies."
+      ],
+      "Tracks": [
+        {
+          "Title": "euphoric field",
+          "Artist": "ELISA",
+          "Album": "euphoric field",
+          "Aliases": []
+        },
+        {
+          "Title": "ebullient future",
+          "Artist": "ELISA",
+          "Album": "ebullient future",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "euphoric field（第一季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1QW4y1z76Q",
+          "BoundTrackTitles": [
+            "euphoric field"
+          ]
+        },
+        {
+          "Name": "ebullient future（第二季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1jN4y1j7U8",
+          "BoundTrackTitles": [
+            "ebullient future"
+          ]
+        }
+      ]
+    }
+  ]
+}

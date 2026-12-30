@@ -1,0 +1,89 @@
+{
+  "SchemaVersion": 1,
+  "Name": "约会大作战",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《デート・ア・ライブ》《Trust in you》《I Swear》《OveR》4 首《约会大作战》一至四季完整版 OP 剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:16:12.513473+08:00",
+  "Works": [
+    {
+      "Name": "约会大作战",
+      "OriginalName": "デート・ア・ライブ",
+      "Aliases": [
+        "约战",
+        "Date A Live"
+      ],
+      "Tracks": [
+        {
+          "Title": "デート・ア・ライブ",
+          "Artist": "sweet ARMS",
+          "Album": "デート・ア・ライブ",
+          "Aliases": [
+            "DATE A LIVE",
+            "Date A Live"
+          ]
+        },
+        {
+          "Title": "Trust in you",
+          "Artist": "sweet ARMS",
+          "Album": "Trust in you",
+          "Aliases": []
+        },
+        {
+          "Title": "I Swear",
+          "Artist": "sweet ARMS",
+          "Album": "I Swear",
+          "Aliases": []
+        },
+        {
+          "Title": "OveR",
+          "Artist": "富田美憂",
+          "Album": "OveR",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "DATE A LIVE（第一季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1bg4y1v727",
+          "BoundTrackTitles": [
+            "デート・ア・ライブ"
+          ]
+        },
+        {
+          "Name": "Trust in you（第二季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1CV41167bE",
+          "BoundTrackTitles": [
+            "Trust in you"
+          ]
+        },
+        {
+          "Name": "I Swear（第三季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV17K4y1e7Qy",
+          "BoundTrackTitles": [
+            "I Swear"
+          ]
+        },
+        {
+          "Name": "OveR（第四季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Ye4y1g7ME",
+          "BoundTrackTitles": [
+            "OveR"
+          ]
+        }
+      ]
+    }
+  ]
+}

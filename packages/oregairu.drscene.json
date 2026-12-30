@@ -3,7 +3,7 @@
   "Name": "我的青春恋爱物语果然有问题",
   "Author": "次元电台",
   "Version": "1.0.0",
-  "Description": "收录《ユキトキ (雪融)》《春擬き》2 首春物第一、二季完整版 OP 剪辑（PCS Studio）。",
+  "Description": "收录《ユキトキ (雪融)》《春擬き》《芽ぐみの雨》3 首春物第一至三季完整版 OP 剪辑（PCS Studio）。",
   "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
   "Works": [
     {
@@ -32,6 +32,15 @@
             "春拟",
             "Harumodoki"
           ]
+        },
+        {
+          "Title": "芽ぐみの雨",
+          "Artist": "やなぎなぎ",
+          "Album": "芽ぐみの雨",
+          "Aliases": [
+            "春雨",
+            "Megumi no Ame"
+          ]
         }
       ],
       "Scenes": [
@@ -53,6 +62,16 @@
           "SourceRef": "BV14K411H71L",
           "BoundTrackTitles": [
             "ユキトキ"
+          ]
+        },
+        {
+          "Name": "芽ぐみの雨（第三季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Dv41157rW",
+          "BoundTrackTitles": [
+            "芽ぐみの雨"
           ]
         }
       ]

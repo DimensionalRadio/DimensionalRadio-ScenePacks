@@ -1,0 +1,100 @@
+{
+  "SchemaVersion": 1,
+  "Name": "白色相簿2",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《届かない恋 '13》《深爱》《After All ～綴る想い～》《悪女》4 首《白色相簿2》完整版 OP/插曲场景（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:16:12.513473+08:00",
+  "Works": [
+    {
+      "Name": "白色相簿2",
+      "OriginalName": "WHITE ALBUM2",
+      "Aliases": [
+        "White Album 2",
+        "白学",
+        "WA2"
+      ],
+      "Tracks": [
+        {
+          "Title": "届かない恋",
+          "Artist": "上原れな",
+          "Album": "WHITE ALBUM2",
+          "Aliases": [
+            "届かない恋 '13",
+            "传达不到的爱恋",
+            "Todokanai Koi"
+          ]
+        },
+        {
+          "Title": "深愛",
+          "Artist": "水樹奈々 / 小木曽雪菜",
+          "Album": "WHITE ALBUM2",
+          "Aliases": [
+            "深爱",
+            "Shinai"
+          ]
+        },
+        {
+          "Title": "After All ～綴る想い～",
+          "Artist": "上原れな",
+          "Album": "WHITE ALBUM2",
+          "Aliases": [
+            "After All",
+            "After All-綴る想い-"
+          ]
+        },
+        {
+          "Title": "悪女",
+          "Artist": "小木曽雪菜 (CV.米澤円)",
+          "Album": "WHITE ALBUM2 Original Soundtrack",
+          "Aliases": [
+            "恶女",
+            "Akujo"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "届かない恋 '13（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Hv411i7cH",
+          "BoundTrackTitles": [
+            "届かない恋"
+          ]
+        },
+        {
+          "Name": "深爱（雪菜版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1ERk5YDEDo",
+          "BoundTrackTitles": [
+            "深愛"
+          ]
+        },
+        {
+          "Name": "After All ～綴る想い～",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV15V411v79i",
+          "BoundTrackTitles": [
+            "After All ～綴る想い～"
+          ]
+        },
+        {
+          "Name": "悪女（抒情向 AMV）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Tx4y1177a",
+          "BoundTrackTitles": [
+            "悪女"
+          ]
+        }
+      ]
+    }
+  ]
+}

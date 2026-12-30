@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 1,
+  "Name": "缘之空",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录 eufonius 演唱的《缘之空》OP《比翼の羽根 (比翼的翅膀)》完整版专属场景。",
+  "ExportedAt": "2026-12-31T05:16:12.513473+08:00",
+  "Works": [
+    {
+      "Name": "缘之空",
+      "OriginalName": "ヨスガノソラ",
+      "Aliases": [
+        "Yosuga no Sora"
+      ],
+      "Tracks": [
+        {
+          "Title": "比翼の羽根",
+          "Artist": "eufonius",
+          "Album": "比翼の羽根",
+          "Aliases": [
+            "比翼的翅膀",
+            "Hiyoku no Hane"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "比翼の羽根（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1AeL36CE79",
+          "BoundTrackTitles": [
+            "比翼の羽根"
+          ]
+        }
+      ]
+    }
+  ]
+}

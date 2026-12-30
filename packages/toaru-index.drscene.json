@@ -1,0 +1,91 @@
+{
+  "SchemaVersion": 1,
+  "Name": "魔法禁书目录",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《PSI-missing》《No buts!》《ROAR》《誓い言～スコシだけもう一度～》4 首《魔法禁书目录》完整版 OP/ED 场景。",
+  "ExportedAt": "2026-12-31T05:16:12.513473+08:00",
+  "Works": [
+    {
+      "Name": "魔法禁书目录",
+      "OriginalName": "とある魔術の禁書目録",
+      "Aliases": [
+        "魔禁",
+        "Toaru Majutsu no Index"
+      ],
+      "Tracks": [
+        {
+          "Title": "PSI-missing",
+          "Artist": "川田まみ",
+          "Album": "PSI-missing",
+          "Aliases": []
+        },
+        {
+          "Title": "No buts!",
+          "Artist": "川田まみ",
+          "Album": "No buts!",
+          "Aliases": []
+        },
+        {
+          "Title": "ROAR",
+          "Artist": "黒崎真音",
+          "Album": "ROAR",
+          "Aliases": []
+        },
+        {
+          "Title": "誓い言～スコシだけもう一度～ (誓言～再度重来～)",
+          "Artist": "IKU (いく)",
+          "Album": "とある魔術の楽曲目録 (某魔法的乐曲目录)",
+          "Aliases": [
+            "誓い言～スコシだけもう一度～",
+            "誓い言",
+            "誓言～再度重来～",
+            "Chikaigoto"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "PSI-missing（第一季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1zL411L7um",
+          "BoundTrackTitles": [
+            "PSI-missing"
+          ]
+        },
+        {
+          "Name": "No buts!（第二季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1DF411V7mN",
+          "BoundTrackTitles": [
+            "No buts!"
+          ]
+        },
+        {
+          "Name": "ROAR（第三季 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1MU4y1Q74M",
+          "BoundTrackTitles": [
+            "ROAR"
+          ]
+        },
+        {
+          "Name": "誓い言～スコシだけもう一度～（ED2 完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1vb41127JD",
+          "BoundTrackTitles": [
+            "誓い言～スコシだけもう一度～ (誓言～再度重来～)"
+          ]
+        }
+      ]
+    }
+  ]
+}

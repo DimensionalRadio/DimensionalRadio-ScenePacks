@@ -355,23 +355,23 @@
     {
       "id": "madoka-magica",
       "name": "魔法少女小圆",
-      "description": "收录《コネクト (Connect)》《Magia》2 首《魔法少女小圆》完整版 OP/ED 剧本级加长剪辑（PCS Studio）。",
+      "description": "收录《コネクト (Connect)》《Magia》《and I'm home》3 首《魔法少女小圆》完整版 OP/ED/角色曲剪辑（PCS Studio）。",
       "author": "次元电台",
       "version": "1.0.0",
       "date": "2026-12-31",
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/madoka-magica.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/madoka-magica.drscene.json",
-      "size": 1422,
-      "sha256": "2062418075c230df97fca988c9014a92b452beaf9efcbbf5017665ef980c880e",
+      "size": 1939,
+      "sha256": "11c43e1cf92489658e706df2bae938447b5e4c1087e040e4b083487b4c26888d",
       "workCount": 1,
-      "sceneCount": 2,
+      "sceneCount": 3,
       "tags": [
         "推荐",
         "动漫",
         "魔法少女小圆",
         "合集"
       ],
-      "md5": "6085e7dc4a2377e511c9e54797a02597"
+      "md5": "a3d60b7c1b98fc40ca03900ecabdd656"
     },
     {
       "id": "no-game-no-life",
@@ -417,22 +417,22 @@
     {
       "id": "oregairu",
       "name": "我的青春恋爱物语果然有问题",
-      "description": "收录《ユキトキ (雪融)》《春擬き》2 首春物第一、二季完整版 OP 剪辑（PCS Studio）。",
+      "description": "收录《ユキトキ (雪融)》《春擬き》《芽ぐみの雨》3 首春物第一至三季完整版 OP 剪辑（PCS Studio）。",
       "author": "次元电台",
       "version": "1.0.0",
       "date": "2026-12-31",
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/oregairu.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/oregairu.drscene.json",
-      "size": 1580,
-      "sha256": "cb23cbda16c73e7d14f59f3e4d43d0fd40cdd528f9442edb82d264b037bf44b3",
+      "size": 2105,
+      "sha256": "f4d74bc9dca4ba83965628f7e61bd479cb0646cbda04cb2fc0aa56aa7c6e8a02",
       "workCount": 1,
-      "sceneCount": 2,
+      "sceneCount": 3,
       "tags": [
         "动漫",
         "春物",
         "合集"
       ],
-      "md5": "c35bf4b97cc74b568d614569a7256646"
+      "md5": "756824d40f73c772bc0a1f16fe335526"
     },
     {
       "id": "steins-gate",
@@ -535,6 +535,155 @@
         "单曲"
       ],
       "md5": "6ebfa919f7a4bfb2bad82efcf36433f7"
+    },
+    {
+      "id": "monogatari-series",
+      "name": "物语系列 · 经典名曲",
+      "description": "收录《恋爱循环》《白金DISCO》《君の知らない物語》《夕立方程式》4 首《化物语 / 伪物语 / 终物语》完整版 OP/ED 专属场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/monogatari-series.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/monogatari-series.drscene.json",
+      "size": 2701,
+      "sha256": "9a3f81d737a3b971430e249ec396c63fc0754a6fc51f37d8003ffd78c6e2c6a2",
+      "workCount": 1,
+      "sceneCount": 4,
+      "tags": [
+        "推荐",
+        "动漫",
+        "物语系列",
+        "合集"
+      ],
+      "md5": "c47effcab9bea30d685cec045fd48f19"
+    },
+    {
+      "id": "anohana",
+      "name": "未闻花名",
+      "description": "收录《secret base ～君がくれたもの～》《青い栞 (蓝色书签)》2 首《未闻花名》完整版经典曲目场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/anohana.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/anohana.drscene.json",
+      "size": 1747,
+      "sha256": "101485c4ad3ac71113a1ecf2d65e65861d284d4473b4659d777fb77f4bf4391b",
+      "workCount": 1,
+      "sceneCount": 2,
+      "tags": [
+        "推荐",
+        "动漫",
+        "催泪",
+        "未闻花名",
+        "合集"
+      ],
+      "md5": "75b3da269ea8b3bc7bb2067e9bfdc9cd"
+    },
+    {
+      "id": "white-album-2",
+      "name": "白色相簿2",
+      "description": "收录《届かない恋 '13》《深爱》《After All ～綴る想い～》《悪女》4 首《白色相簿2》完整版 OP/插曲场景（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/white-album-2.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/white-album-2.drscene.json",
+      "size": 2628,
+      "sha256": "2e42733593f9f2225ac1942208c1aa8edd1a3387499eda0dbd36ed3888f308f4",
+      "workCount": 1,
+      "sceneCount": 4,
+      "tags": [
+        "推荐",
+        "动漫",
+        "Galgame",
+        "白色相簿2",
+        "合集"
+      ],
+      "md5": "9335f2648022ae54e065183ca6c9b502"
+    },
+    {
+      "id": "yosuga-no-sora",
+      "name": "缘之空",
+      "description": "收录 eufonius 演唱的《缘之空》OP《比翼の羽根 (比翼的翅膀)》完整版专属场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/yosuga-no-sora.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/yosuga-no-sora.drscene.json",
+      "size": 984,
+      "sha256": "24c1159bb060d9f1171ef9ffa460b0ff3a3862ed84df67a8ead4f6c2c760e87a",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "Galgame",
+        "缘之空",
+        "单曲"
+      ],
+      "md5": "20f21804f18f1ecbfd29f23388211deb"
+    },
+    {
+      "id": "ef-a-tale-of-memories",
+      "name": "悠久之翼",
+      "description": "收录 ELISA 演唱的《euphoric field》《ebullient future》2 首《悠久之翼》第一、二季完整版 OP 剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/ef-a-tale-of-memories.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/ef-a-tale-of-memories.drscene.json",
+      "size": 1417,
+      "sha256": "ba631077a4a2a9e410a0899d11801a86e429697c49e389cc0951e9fe8705d49f",
+      "workCount": 1,
+      "sceneCount": 2,
+      "tags": [
+        "动漫",
+        "Galgame",
+        "催泪",
+        "悠久之翼",
+        "合集"
+      ],
+      "md5": "349442135956cffc79fcc6840f8d939f"
+    },
+    {
+      "id": "toaru-index",
+      "name": "魔法禁书目录",
+      "description": "收录《PSI-missing》《No buts!》《ROAR》《誓い言～スコシだけもう一度～》4 首《魔法禁书目录》完整版 OP/ED 场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/toaru-index.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/toaru-index.drscene.json",
+      "size": 2589,
+      "sha256": "5af0ce7601b08a05507b6205da682244fc5ad2e05a77f8018396e59e46af5201",
+      "workCount": 1,
+      "sceneCount": 4,
+      "tags": [
+        "动漫",
+        "魔法禁书目录",
+        "合集"
+      ],
+      "md5": "5ba0185eb0801283f739db74d73b39dc"
+    },
+    {
+      "id": "date-a-live",
+      "name": "约会大作战",
+      "description": "收录《デート・ア・ライブ》《Trust in you》《I Swear》《OveR》4 首《约会大作战》一至四季完整版 OP 剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/date-a-live.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/date-a-live.drscene.json",
+      "size": 2329,
+      "sha256": "11cdbdb86b9fe0741d4d39933d8ef565448fa3abc62c97ffb443fcf5dc2284d2",
+      "workCount": 1,
+      "sceneCount": 4,
+      "tags": [
+        "推荐",
+        "动漫",
+        "约会大作战",
+        "合集"
+      ],
+      "md5": "c729a12c87266e41d94cf936dd988798"
     }
   ]
 }

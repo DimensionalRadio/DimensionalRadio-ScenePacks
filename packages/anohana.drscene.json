@@ -1,0 +1,61 @@
+{
+  "SchemaVersion": 1,
+  "Name": "未闻花名",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《secret base ～君がくれたもの～》《青い栞 (蓝色书签)》2 首《未闻花名》完整版经典曲目场景。",
+  "ExportedAt": "2026-12-31T05:16:12.513473+08:00",
+  "Works": [
+    {
+      "Name": "未闻花名",
+      "OriginalName": "あの日見た花の名前を僕達はまだ知らない。",
+      "Aliases": [
+        "Anohana",
+        "我们仍未知道那天所看见的花的名字"
+      ],
+      "Tracks": [
+        {
+          "Title": "secret base ～君がくれたもの～",
+          "Artist": "茅野愛衣 / 戸松遥 / 早見沙織",
+          "Album": "secret base ～君がくれたもの～",
+          "Aliases": [
+            "secret base",
+            "你给我的所有",
+            "secret base ~君がくれたもの~"
+          ]
+        },
+        {
+          "Title": "青い栞",
+          "Artist": "Galileo Galilei",
+          "Album": "青い栞",
+          "Aliases": [
+            "蓝色书签",
+            "Aoi Shiori"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "secret base（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Zf4y157Me",
+          "BoundTrackTitles": [
+            "secret base ～君がくれたもの～"
+          ]
+        },
+        {
+          "Name": "青い栞（4K 完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1dywzeAEwo",
+          "BoundTrackTitles": [
+            "青い栞"
+          ]
+        }
+      ]
+    }
+  ]
+}

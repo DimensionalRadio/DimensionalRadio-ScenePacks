@@ -3,7 +3,7 @@
   "Name": "魔法少女小圆",
   "Author": "次元电台",
   "Version": "1.0.0",
-  "Description": "收录《コネクト (Connect)》《Magia》2 首《魔法少女小圆》完整版 OP/ED 剧本级加长剪辑（PCS Studio）。",
+  "Description": "收录《コネクト (Connect)》《Magia》《and I'm home》3 首《魔法少女小圆》完整版 OP/ED/角色曲剪辑（PCS Studio）。",
   "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
   "Works": [
     {
@@ -28,6 +28,14 @@
           "Artist": "Kalafina",
           "Album": "Magia",
           "Aliases": []
+        },
+        {
+          "Title": "and I'm home",
+          "Artist": "喜多村英梨 / 野中藍",
+          "Album": "魔法少女まどか☆マギカ",
+          "Aliases": [
+            "And I'm Home"
+          ]
         }
       ],
       "Scenes": [
@@ -49,6 +57,16 @@
           "SourceRef": "BV1n5411D77G",
           "BoundTrackTitles": [
             "Magia"
+          ]
+        },
+        {
+          "Name": "and I'm home（红蓝角色曲）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1y51TY1E3b",
+          "BoundTrackTitles": [
+            "and I'm home"
           ]
         }
       ]
