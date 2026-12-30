@@ -437,23 +437,23 @@
     {
       "id": "steins-gate",
       "name": "命运石之门",
-      "description": "收录《命运石之门》OP《Hacking to the Gate》完整版剧本级加长剪辑（PCS Studio）。",
+      "description": "收录《Hacking to the Gate》《ファティマ (Fatima)》《スカイクラッドの観測者》《Believe me》4 首《命运石之门》经典名曲完整版剪辑（PCS Studio）。",
       "author": "次元电台",
       "version": "1.0.0",
       "date": "2026-12-31",
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/steins-gate.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/steins-gate.drscene.json",
-      "size": 1001,
-      "sha256": "2c3366ce91dc4c0d72509e8c92d495ab21d97ac965f3b8dc81737867ae51cc1f",
+      "size": 2705,
+      "sha256": "2f50db123a1a289146d9c9ec2b4498da54888616101268c12704e9337474cf1d",
       "workCount": 1,
-      "sceneCount": 1,
+      "sceneCount": 4,
       "tags": [
         "推荐",
         "动漫",
         "命运石之门",
-        "单曲"
+        "合集"
       ],
-      "md5": "6c36e1ca41c93cd342ae3bc58761a30b"
+      "md5": "41d1ddbaf3ef24c16854bd2edd40e635"
     },
     {
       "id": "bocchi-the-rock",
@@ -478,23 +478,23 @@
     },
     {
       "id": "fate-ubw",
-      "name": "Fate/stay night [UBW]",
-      "description": "收录 Aimer《Brave Shine》完整版 OP2 剧本级加长剪辑（PCS Studio）。",
+      "name": "Fate 系列精选",
+      "description": "收录《Brave Shine》(UBW)、《oath sign》《to the beginning》(Fate/Zero) 3 首 Fate 系列完整版 OP 剪辑（PCS Studio）。",
       "author": "次元电台",
       "version": "1.0.0",
       "date": "2026-12-31",
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/fate-ubw.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/fate-ubw.drscene.json",
-      "size": 922,
-      "sha256": "d79b3fa386921ee6fc45000eb755a477bfa26f1da4572220160ff5a85360b094",
+      "size": 1862,
+      "sha256": "216348e454bde25b7c780219093007ec9472419589a6a30fea198578cb7eb040",
       "workCount": 1,
-      "sceneCount": 1,
+      "sceneCount": 3,
       "tags": [
         "动漫",
         "Fate",
-        "单曲"
+        "合集"
       ],
-      "md5": "9f5f03be8ca244db5634a743116e105a"
+      "md5": "3aac5aeac1647a553c3c9a83a04a82f7"
     },
     {
       "id": "guilty-crown",

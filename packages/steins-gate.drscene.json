@@ -3,7 +3,7 @@
   "Name": "命运石之门",
   "Author": "次元电台",
   "Version": "1.0.0",
-  "Description": "收录《命运石之门》OP《Hacking to the Gate》完整版剧本级加长剪辑（PCS Studio）。",
+  "Description": "收录《Hacking to the Gate》《ファティマ (Fatima)》《スカイクラッドの観測者》《Believe me》4 首《命运石之门》经典名曲完整版剪辑（PCS Studio）。",
   "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
   "Works": [
     {
@@ -21,6 +21,33 @@
           "Aliases": [
             "伊藤加奈子"
           ]
+        },
+        {
+          "Title": "ファティマ",
+          "Artist": "いとうかなこ",
+          "Album": "ファティマ",
+          "Aliases": [
+            "Fatima",
+            "法蒂玛"
+          ]
+        },
+        {
+          "Title": "スカイクラッドの観測者",
+          "Artist": "いとうかなこ",
+          "Album": "スカイクラッドの観測者",
+          "Aliases": [
+            "Skyclad Observer",
+            "Skyclad的观测者",
+            "スカイクラッドの観测者"
+          ]
+        },
+        {
+          "Title": "Believe me",
+          "Artist": "阿保剛",
+          "Album": "STEINS;GATE Original Soundtrack",
+          "Aliases": [
+            "Believe Me"
+          ]
         }
       ],
       "Scenes": [
@@ -32,6 +59,36 @@
           "SourceRef": "BV1og411G7VP",
           "BoundTrackTitles": [
             "Hacking to the Gate"
+          ]
+        },
+        {
+          "Name": "ファティマ（命运石之门0 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1aL41117q4",
+          "BoundTrackTitles": [
+            "ファティマ"
+          ]
+        },
+        {
+          "Name": "スカイクラッドの観測者（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1ov411T7SL",
+          "BoundTrackTitles": [
+            "スカイクラッドの観測者"
+          ]
+        },
+        {
+          "Name": "Believe me（插曲）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1w44y1x78B",
+          "BoundTrackTitles": [
+            "Believe me"
           ]
         }
       ]
