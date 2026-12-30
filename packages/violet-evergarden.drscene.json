@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 1,
+  "Name": "紫罗兰永恒花园",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录 TRUE 演唱的《紫罗兰永恒花园》OP《Sincerely》完整版剧本级加长剪辑（PCS Studio）。",
+  "ExportedAt": "2026-12-31T05:26:27.730780+08:00",
+  "Works": [
+    {
+      "Name": "紫罗兰永恒花园",
+      "OriginalName": "ヴァイオレット・エヴァーガーデン",
+      "Aliases": [
+        "Violet Evergarden",
+        "薇尔莉特"
+      ],
+      "Tracks": [
+        {
+          "Title": "Sincerely",
+          "Artist": "TRUE",
+          "Album": "Sincerely",
+          "Aliases": [
+            "唐沢美帆"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "Sincerely（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Eh411Z7Nw",
+          "BoundTrackTitles": [
+            "Sincerely"
+          ]
+        }
+      ]
+    }
+  ]
+}

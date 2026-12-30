@@ -1,0 +1,41 @@
+{
+  "SchemaVersion": 1,
+  "Name": "赛博朋克：边缘行者",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《赛博朋克：边缘行者 / 2077》经典主题曲《I Really Want to Stay at Your House》4K HDR 完整版 MV。",
+  "ExportedAt": "2026-12-31T05:26:27.730780+08:00",
+  "Works": [
+    {
+      "Name": "赛博朋克：边缘行者",
+      "OriginalName": "Cyberpunk: Edgerunners",
+      "Aliases": [
+        "赛博朋克2077",
+        "Cyberpunk 2077",
+        "边缘行者"
+      ],
+      "Tracks": [
+        {
+          "Title": "I Really Want to Stay at Your House",
+          "Artist": "Rosa Walton / Hallie Coggins",
+          "Album": "Cyberpunk 2077: Radio, Vol. 2",
+          "Aliases": [
+            "I Really Want to Stay At Your House"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "I Really Want to Stay at Your House（4K HDR）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1tB4y1E7oT",
+          "BoundTrackTitles": [
+            "I Really Want to Stay at Your House"
+          ]
+        }
+      ]
+    }
+  ]
+}

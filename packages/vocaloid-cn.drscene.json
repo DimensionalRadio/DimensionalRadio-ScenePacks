@@ -1,0 +1,124 @@
+{
+  "SchemaVersion": 1,
+  "Name": "中 V 术力口名曲",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《普通DISCO》《权御天下》《霜雪千年》《达拉崩吧》《勾指起誓》《九九八十一》6 首中 V 殿堂级名曲官方原版与 4K 修复 PV。",
+  "ExportedAt": "2026-12-31T05:26:27.730780+08:00",
+  "Works": [
+    {
+      "Name": "中 V 术力口名曲",
+      "OriginalName": "Vocaloid CN Classics",
+      "Aliases": [
+        "中V",
+        "术力口",
+        "洛天依",
+        "言和",
+        "乐正绫",
+        "Vsinger"
+      ],
+      "Tracks": [
+        {
+          "Title": "普通DISCO",
+          "Artist": "ilem / 洛天依 / 言和",
+          "Album": "普通DISCO",
+          "Aliases": [
+            "普通Disco"
+          ]
+        },
+        {
+          "Title": "权御天下",
+          "Artist": "乌龟Sui / 洛天依",
+          "Album": "权御天下",
+          "Aliases": []
+        },
+        {
+          "Title": "霜雪千年",
+          "Artist": "COP / 洛天依 / 乐正绫",
+          "Album": "霜雪千年",
+          "Aliases": []
+        },
+        {
+          "Title": "达拉崩吧",
+          "Artist": "ilem / 洛天依 / 言和",
+          "Album": "达拉崩吧",
+          "Aliases": []
+        },
+        {
+          "Title": "勾指起誓",
+          "Artist": "ilem / 洛天依",
+          "Album": "勾指起誓",
+          "Aliases": []
+        },
+        {
+          "Title": "九九八十一",
+          "Artist": "乌龟Sui / 乐正绫 / 洛天依",
+          "Album": "九九八十一",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "普通DISCO（官方原版）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1zs411S7sz",
+          "BoundTrackTitles": [
+            "普通DISCO"
+          ]
+        },
+        {
+          "Name": "权御天下（4K60 修复）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1aL411x73E",
+          "BoundTrackTitles": [
+            "权御天下"
+          ]
+        },
+        {
+          "Name": "霜雪千年（2024 官方重置）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1zM4m1r7JS",
+          "BoundTrackTitles": [
+            "霜雪千年"
+          ]
+        },
+        {
+          "Name": "达拉崩吧（官方原版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1sx411k7ug",
+          "BoundTrackTitles": [
+            "达拉崩吧"
+          ]
+        },
+        {
+          "Name": "勾指起誓（官方原版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Jb411U7u2",
+          "BoundTrackTitles": [
+            "勾指起誓"
+          ]
+        },
+        {
+          "Name": "九九八十一（官方原版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1es41197ai",
+          "BoundTrackTitles": [
+            "九九八十一"
+          ]
+        }
+      ]
+    }
+  ]
+}

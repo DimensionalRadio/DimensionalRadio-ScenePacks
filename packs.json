@@ -271,25 +271,25 @@
     },
     {
       "id": "vocaloid-divas",
-      "name": "初音未来 × 洛天依 · 桌面歌姬",
-      "description": "联动壁纸中心 4 组初音未来、重音与 4K 洛天依唱片机壁纸，覆盖《World is Mine》《千本桜》《メズマライザー》《权御天下》《霜雪千年》等 V 家名曲。",
+      "name": "日 V 术力口名曲",
+      "description": "收录《千本桜》《Tell Your World》《砂の惑星》《ゴーストルール》《メズマライザー》《深海少女》《Rolling Girl》7 首日 V 殿堂级名曲 4K 修复与官方原版 PV。",
       "author": "次元电台",
       "version": "1.0.0",
       "date": "2026-12-31",
       "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/vocaloid-divas.jpg",
       "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/vocaloid-divas.drscene.json",
-      "size": 4075,
-      "sha256": "045be5804c201960925ed0f0ac97832180940600c345db36694228e7a07e1fd0",
+      "size": 4188,
+      "sha256": "c5b20416c5c12a3e735016562c6d649e2f50fc08a54318ca37c95c776979ad93",
       "workCount": 1,
-      "sceneCount": 4,
+      "sceneCount": 7,
       "tags": [
         "推荐",
         "Vocaloid",
+        "术力口",
         "初音未来",
-        "洛天依",
         "合集"
       ],
-      "md5": "1098442b00b2f0a49ca899cd30f74d0b"
+      "md5": "6c8f1ddd37f783234a3ca17c16e9ac81"
     },
     {
       "id": "toaru-academy-city",
@@ -684,6 +684,71 @@
         "合集"
       ],
       "md5": "c729a12c87266e41d94cf936dd988798"
+    },
+    {
+      "id": "vocaloid-cn",
+      "name": "中 V 术力口名曲",
+      "description": "收录《普通DISCO》《权御天下》《霜雪千年》《达拉崩吧》《勾指起誓》《九九八十一》6 首中 V 殿堂级名曲官方原版与 4K 修复 PV。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/vocaloid-cn.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/vocaloid-cn.drscene.json",
+      "size": 3356,
+      "sha256": "0e85b2d925c856bcd3565bb6e07141ae5575565d52ceda1b7d9b432ecb336a60",
+      "workCount": 1,
+      "sceneCount": 6,
+      "tags": [
+        "推荐",
+        "Vocaloid",
+        "术力口",
+        "洛天依",
+        "合集"
+      ],
+      "md5": "e352a086d710b2e6549ee1bf53203084"
+    },
+    {
+      "id": "cyberpunk-edgerunners",
+      "name": "赛博朋克：边缘行者",
+      "description": "收录《赛博朋克：边缘行者 / 2077》经典主题曲《I Really Want to Stay at Your House》4K HDR 完整版 MV。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/cyberpunk-edgerunners.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/cyberpunk-edgerunners.drscene.json",
+      "size": 1176,
+      "sha256": "585bcc8c83fba32035bbc6f00f5c89d15445f1541bd2e9a0a4a74533d1657538",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "推荐",
+        "动漫",
+        "赛博朋克",
+        "单曲"
+      ],
+      "md5": "4fd71380c572a0171f567e7b6e4d0ea1"
+    },
+    {
+      "id": "violet-evergarden",
+      "name": "紫罗兰永恒花园",
+      "description": "收录 TRUE 演唱的《紫罗兰永恒花园》OP《Sincerely》完整版剧本级加长剪辑（PCS Studio）。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/violet-evergarden.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/violet-evergarden.drscene.json",
+      "size": 1013,
+      "sha256": "60e2a879a4c315a02f4a3ddda793fa17f2f94289e01fa1df81c45e5bc8a7c70d",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "推荐",
+        "动漫",
+        "催泪",
+        "京阿尼",
+        "单曲"
+      ],
+      "md5": "2d2a397d53d5f6aee3bea299064f022f"
     }
   ]
 }

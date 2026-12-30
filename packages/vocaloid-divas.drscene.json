@@ -1,45 +1,22 @@
 {
   "SchemaVersion": 1,
-  "Name": "初音未来 × 洛天依 · 桌面歌姬",
+  "Name": "日 V 术力口名曲",
   "Author": "次元电台",
   "Version": "1.0.0",
-  "Description": "联动壁纸中心 4 组初音未来、重音与 4K 洛天依唱片机壁纸，覆盖《World is Mine》《千本桜》《メズマライザー》《权御天下》《霜雪千年》等 V 家名曲。",
-  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Description": "收录《千本桜》《Tell Your World》《砂の惑星》《ゴーストルール》《メズマライザー》《深海少女》《Rolling Girl》7 首日 V 殿堂级名曲 4K 修复与官方原版 PV。",
+  "ExportedAt": "2026-12-31T05:26:27.730780+08:00",
   "Works": [
     {
-      "Name": "初音未来 × 洛天依",
-      "OriginalName": "Vocaloid",
+      "Name": "日 V 术力口名曲",
+      "OriginalName": "Vocaloid JP Classics",
       "Aliases": [
+        "术力口",
+        "日V",
+        "Vocaloid",
         "初音未来",
-        "初音ミク",
-        "洛天依",
-        "Vocaloid"
+        "初音ミク"
       ],
       "Tracks": [
-        {
-          "Title": "ワールドイズマイン",
-          "Artist": "supercell / 初音ミク",
-          "Album": "supercell",
-          "Aliases": [
-            "World is Mine",
-            "世界第一公主殿下"
-          ]
-        },
-        {
-          "Title": "Tell Your World",
-          "Artist": "livetune / 初音ミク",
-          "Album": "Tell Your World",
-          "Aliases": []
-        },
-        {
-          "Title": "メルト",
-          "Artist": "supercell / 初音ミク",
-          "Album": "supercell",
-          "Aliases": [
-            "Melt",
-            "融化"
-          ]
-        },
         {
           "Title": "千本桜",
           "Artist": "黒うさP / 初音ミク",
@@ -48,6 +25,12 @@
             "千本樱",
             "Senbonzakura"
           ]
+        },
+        {
+          "Title": "Tell Your World",
+          "Artist": "livetune / 初音ミク",
+          "Album": "Tell Your World",
+          "Aliases": []
         },
         {
           "Title": "砂の惑星",
@@ -77,71 +60,92 @@
           ]
         },
         {
-          "Title": "权御天下",
-          "Artist": "洛天依 / 乌龟Sui",
-          "Album": "权御天下",
-          "Aliases": []
-        },
-        {
-          "Title": "霜雪千年",
-          "Artist": "洛天依 / 乐正绫",
-          "Album": "霜雪千年",
-          "Aliases": []
-        },
-        {
-          "Title": "达拉崩吧",
-          "Artist": "洛天依 / 言和 / ilem",
-          "Album": "达拉崩吧",
+          "Title": "深海少女",
+          "Artist": "ゆうゆ / 初音ミク",
+          "Album": "深海少女",
           "Aliases": [
-            "普通DISCO"
+            "Shinkai Shoujo"
+          ]
+        },
+        {
+          "Title": "ローリンガール",
+          "Artist": "wowaka / 初音ミク",
+          "Album": "アンハッピーリフレイン",
+          "Aliases": [
+            "Rolling Girl",
+            "翻滚少女"
           ]
         }
       ],
       "Scenes": [
         {
-          "Name": "初音未来 · 播放器舞台",
+          "Name": "千本桜（4K 超清原版 MV）",
           "ResourceType": "Video",
           "IsDefault": true,
           "IsEnabled": true,
-          "SourceRef": "wp:miku-player",
+          "SourceRef": "BV1sM4y1V7x1",
           "BoundTrackTitles": [
-            "ワールドイズマイン",
-            "Tell Your World",
-            "メルト"
+            "千本桜"
           ]
         },
         {
-          "Name": "初音未来 · 苍蓝幻境",
+          "Name": "Tell Your World（4K60）",
           "ResourceType": "Video",
           "IsDefault": false,
           "IsEnabled": true,
-          "SourceRef": "wp:miku-aniluoty",
+          "SourceRef": "BV1ti4y1r7We",
           "BoundTrackTitles": [
-            "千本桜",
-            "砂の惑星",
+            "Tell Your World"
+          ]
+        },
+        {
+          "Name": "砂の惑星（4K60）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1kb4y1e7ma",
+          "BoundTrackTitles": [
+            "砂の惑星"
+          ]
+        },
+        {
+          "Name": "幽灵法则 Ghost Rule",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1ps411R7mY",
+          "BoundTrackTitles": [
             "ゴーストルール"
           ]
         },
         {
-          "Name": "初音与重音 · 万圣狂想",
+          "Name": "メズマライザー（官方原版）",
           "ResourceType": "Video",
           "IsDefault": false,
           "IsEnabled": true,
-          "SourceRef": "wp:miku-halloween",
+          "SourceRef": "BV15J4m1A7qy",
           "BoundTrackTitles": [
             "メズマライザー"
           ]
         },
         {
-          "Name": "洛天依 · 秋日唱片机",
+          "Name": "深海少女（4K60 修复）",
           "ResourceType": "Video",
           "IsDefault": false,
           "IsEnabled": true,
-          "SourceRef": "wp:luotianyi-autumn",
+          "SourceRef": "BV1GSAczSExD",
           "BoundTrackTitles": [
-            "权御天下",
-            "霜雪千年",
-            "达拉崩吧"
+            "深海少女"
+          ]
+        },
+        {
+          "Name": "Rolling Girl（4K60）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1hN41197k6",
+          "BoundTrackTitles": [
+            "ローリンガール"
           ]
         }
       ]
