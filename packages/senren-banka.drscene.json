@@ -1,0 +1,50 @@
+{
+  "SchemaVersion": 1,
+  "Name": "千恋*万花 · 丛雨",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "联动壁纸中心 2K 丛雨壁纸，收录《恋ひ恋ふ縁》《とおりゃんせ～甘美風来》等《千恋*万花》名曲。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "千恋*万花",
+      "OriginalName": "千恋＊万花",
+      "Aliases": [
+        "千恋万花",
+        "丛雨"
+      ],
+      "Tracks": [
+        {
+          "Title": "恋ひ恋ふ縁",
+          "Artist": "KOTOKO",
+          "Album": "千恋*万花 Original Soundtrack",
+          "Aliases": [
+            "恋ひ恋ふ縁 (恋恋之缘)"
+          ]
+        },
+        {
+          "Title": "とおりゃんせ～甘美風来",
+          "Artist": "春風まゆき",
+          "Album": "千恋*万花 角色歌",
+          "Aliases": [
+            "とおりゃんせ",
+            "甘美风来"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "丛雨 · 穗织古镇",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "wp:murasame",
+          "BoundTrackTitles": [
+            "恋ひ恋ふ縁",
+            "とおりゃんせ～甘美風来"
+          ]
+        }
+      ]
+    }
+  ]
+}

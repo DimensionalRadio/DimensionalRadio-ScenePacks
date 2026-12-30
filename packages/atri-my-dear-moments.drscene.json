@@ -1,0 +1,57 @@
+{
+  "SchemaVersion": 1,
+  "Name": "ATRI -My Dear Moments-",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "联动壁纸中心 4K ATRI 壁纸，收录《光放て！》《Dear Moments》等《ATRI -My Dear Moments-》主题曲。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "ATRI -My Dear Moments-",
+      "OriginalName": "ATRI -My Dear Moments-",
+      "Aliases": [
+        "ATRI",
+        "亚托莉"
+      ],
+      "Tracks": [
+        {
+          "Title": "光放て！",
+          "Artist": "柳麻美",
+          "Album": "ATRI -My Dear Moments- Original Soundtrack",
+          "Aliases": [
+            "光放て",
+            "绽放光芒"
+          ]
+        },
+        {
+          "Title": "Dear Moments",
+          "Artist": "赤尾ひかる",
+          "Album": "ATRI -My Dear Moments- Original Soundtrack",
+          "Aliases": []
+        },
+        {
+          "Title": "あの光",
+          "Artist": "乃木坂46",
+          "Album": "あの光",
+          "Aliases": [
+            "那道光"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "亚托莉 · 海底微光",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "wp:atri",
+          "BoundTrackTitles": [
+            "光放て！",
+            "Dear Moments",
+            "あの光"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "SchemaVersion": 1,
+  "Name": "崩坏3 · 经典印象曲合集",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《TruE》《Moon Halo》《Rubia》《Regression》《Da Capo》《Starfall》《Cyberangel》《Nightglow》8 首《崩坏3》官方印象曲 MV 与动画短片专属场景。",
+  "ExportedAt": "2026-12-31T04:21:15.861165+08:00",
+  "Works": [
+    {
+      "Name": "崩坏3",
+      "OriginalName": "Honkai Impact 3rd",
+      "Aliases": [
+        "崩坏3rd",
+        "往世乐土",
+        "爱莉希雅"
+      ],
+      "Tracks": [
+        {
+          "Title": "TruE",
+          "Artist": "黄龄 / HOYO-MiX",
+          "Album": "TruE",
+          "Aliases": [
+            "因你而在的故事"
+          ]
+        },
+        {
+          "Title": "Moon Halo",
+          "Artist": "茶理理 / TetraCalyx / Hanser / HOYO-MiX",
+          "Album": "Moon Halo",
+          "Aliases": [
+            "薪炎永燃"
+          ]
+        },
+        {
+          "Title": "Rubia",
+          "Artist": "周深 / HOYO-MiX",
+          "Album": "Rubia",
+          "Aliases": [
+            "渡尘"
+          ]
+        },
+        {
+          "Title": "Regression",
+          "Artist": "阿云嘎 / HOYO-MiX",
+          "Album": "Regression",
+          "Aliases": [
+            "阿波卡利斯如是说"
+          ]
+        },
+        {
+          "Title": "Da Capo",
+          "Artist": "车子玉 / HOYO-MiX",
+          "Album": "Da Capo",
+          "Aliases": [
+            "毕业旅行"
+          ]
+        },
+        {
+          "Title": "Starfall",
+          "Artist": "袁娅维 / HOYO-MiX",
+          "Album": "Starfall",
+          "Aliases": [
+            "天穹流星"
+          ]
+        },
+        {
+          "Title": "Cyberangel",
+          "Artist": "Hanser / HOYO-MiX",
+          "Album": "Cyberangel",
+          "Aliases": [
+            "天使重构"
+          ]
+        },
+        {
+          "Title": "Nightglow",
+          "Artist": "蔡健雅 / HOYO-MiX",
+          "Album": "Nightglow",
+          "Aliases": [
+            "最后一课"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "TruE（因你而在的故事）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1sg411y7cZ",
+          "BoundTrackTitles": [
+            "TruE"
+          ]
+        },
+        {
+          "Name": "Moon Halo（薪炎永燃）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Cg411u7Xr",
+          "BoundTrackTitles": [
+            "Moon Halo"
+          ]
+        },
+        {
+          "Name": "Rubia（渡尘）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Yv4y1o7dw",
+          "BoundTrackTitles": [
+            "Rubia"
+          ]
+        },
+        {
+          "Name": "Regression（阿波卡利斯如是说）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1ou411y7mz",
+          "BoundTrackTitles": [
+            "Regression"
+          ]
+        },
+        {
+          "Name": "Da Capo（毕业旅行）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1aM4y1R77W",
+          "BoundTrackTitles": [
+            "Da Capo"
+          ]
+        },
+        {
+          "Name": "Starfall（天穹流星）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1m7411N7mK",
+          "BoundTrackTitles": [
+            "Starfall"
+          ]
+        },
+        {
+          "Name": "Cyberangel（天使重构）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1v4411A7oj",
+          "BoundTrackTitles": [
+            "Cyberangel"
+          ]
+        },
+        {
+          "Name": "Nightglow（最后一课）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Ut411v7EA",
+          "BoundTrackTitles": [
+            "Nightglow"
+          ]
+        }
+      ]
+    }
+  ]
+}

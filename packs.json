@@ -101,6 +101,255 @@
         "合集"
       ],
       "md5": "0640598baa9d0182687f275624f30b9a"
+    },
+    {
+      "id": "suzumiya-haruhi",
+      "name": "凉宫春日的忧郁",
+      "description": "收录《God knows...》《ハレ晴レユカイ (晴天好心情)》《Lost my music》3 首 SOS 团经典名曲与专属演出场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/suzumiya-haruhi.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/suzumiya-haruhi.drscene.json",
+      "size": 2050,
+      "sha256": "c86609dcb65430e9f1dfd211c8f1e4d7f8d984bfad03c77452a560447f44ad92",
+      "workCount": 1,
+      "sceneCount": 3,
+      "tags": [
+        "推荐",
+        "动漫",
+        "凉宫春日",
+        "合集"
+      ],
+      "md5": "4e4ef93a0b607a5886c3a37eabd68f5e"
+    },
+    {
+      "id": "kaguya-no-shiro",
+      "name": "輝夜の城で踊りたい",
+      "description": "《LoveLive!》μ's 经典曲目《輝夜の城で踊りたい (欲于辉夜之城起舞)》专属单曲场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/kaguya-no-shiro.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/kaguya-no-shiro.drscene.json",
+      "size": 1155,
+      "sha256": "b12cbc1bf058203c296eeae9c976bc4524370500c154aa684b3247793d315d19",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "LoveLive!",
+        "单曲"
+      ],
+      "md5": "b4d6b539104972c1e89e2fd1c4a4b767"
+    },
+    {
+      "id": "hsr-penacony",
+      "name": "崩坏：星穹铁道 · 知更鸟与匹诺康尼",
+      "description": "收录《使一颗心免于哀伤》《希望有羽毛和翅膀》《在银河中孤独摇摆》《不眠之夜》《星间旅行》《水龙吟》官方 EP/OP/PV，并联动壁纸中心 4K 知更鸟与《在黎明升起时坠落》动态网页壁纸。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/hsr-penacony.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/hsr-penacony.drscene.json",
+      "size": 4824,
+      "sha256": "e19a795741a893a0945b1ce8d397dc021c4b249d539f9342c679090bc9be9d15",
+      "workCount": 1,
+      "sceneCount": 8,
+      "tags": [
+        "推荐",
+        "游戏",
+        "崩坏：星穹铁道",
+        "知更鸟",
+        "合集"
+      ],
+      "md5": "bd47691e8586805585c0488eb31ce96b"
+    },
+    {
+      "id": "genshin-impact-collection",
+      "name": "原神 · 经典曲目与剧情 PV",
+      "description": "收录《轻涟》《神女劈观》《未行之路》3 支原神官方完整版 MV/短片，并联动壁纸中心神里绫华、妮露、八重神子与珐露珊动态网页壁纸。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/genshin-impact-collection.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/genshin-impact-collection.drscene.json",
+      "size": 4144,
+      "sha256": "4983faad18a90c6b5b8761ff78e90ded1dda90f7a00c37bc0e2864887ab434ef",
+      "workCount": 1,
+      "sceneCount": 7,
+      "tags": [
+        "推荐",
+        "游戏",
+        "原神",
+        "合集"
+      ],
+      "md5": "017b7fdea847ffad9587aa8bf067d52c"
+    },
+    {
+      "id": "honkai3-elysia",
+      "name": "崩坏3 · 经典印象曲合集",
+      "description": "收录《TruE》《Moon Halo》《Rubia》《Regression》《Da Capo》《Starfall》《Cyberangel》《Nightglow》8 首《崩坏3》官方印象曲 MV 与动画短片专属场景。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/honkai3-elysia.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/honkai3-elysia.drscene.json",
+      "size": 4320,
+      "sha256": "59c0006b3591b8c576df8387f8598d48be8bd321ab61c54ab1307458cf3f1ede",
+      "workCount": 1,
+      "sceneCount": 8,
+      "tags": [
+        "推荐",
+        "游戏",
+        "崩坏3",
+        "合集"
+      ],
+      "md5": "26c39e454823252916b6a8d04de5a387"
+    },
+    {
+      "id": "wuthering-waves",
+      "name": "鸣潮 · 今汐与共鸣者",
+      "description": "联动壁纸中心 4K 今汐、绯雪与千咲 3 组场景，匹配《Saving Light》《Waking of a World》等鸣潮原声名曲。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/wuthering-waves.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/wuthering-waves.drscene.json",
+      "size": 1954,
+      "sha256": "909fb550c7bf68aa220144f8dfdc4fc56474d3a800ae05a13ae1ec16086b9ad4",
+      "workCount": 1,
+      "sceneCount": 3,
+      "tags": [
+        "游戏",
+        "鸣潮",
+        "4K",
+        "合集"
+      ],
+      "md5": "af43e20136e72e31a4e991a11129e856"
+    },
+    {
+      "id": "lycoris-recoil",
+      "name": "Lycoris Recoil（莉可丽丝）",
+      "description": "联动壁纸中心《Lycoris Recoil》交互式动态网页壁纸，绑定 OP《ALIVE》与 ED《花の塔》，背景随专辑主色自适应。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/lycoris-recoil.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/lycoris-recoil.drscene.json",
+      "size": 1207,
+      "sha256": "a9b9041951318b844806a7007bf9f2c3f87d951e1c4d4e68fe65bc067cf6edb3",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "推荐",
+        "动漫",
+        "网页",
+        "莉可丽丝"
+      ],
+      "md5": "26e98770c51ac3a527a9f136dc36ee6e"
+    },
+    {
+      "id": "hyouka",
+      "name": "冰菓 · 古典部日常",
+      "description": "联动壁纸中心 4K 千反田爱瑠壁纸，收录《優しさの理由》《まどろみの約束》《未完成ストライド》《君にまつわるミステリー》4 首 OP/ED。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/hyouka.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/hyouka.drscene.json",
+      "size": 1915,
+      "sha256": "ce721cf6d4f7dced99b684fc9b94dd88a9680cbdfd3042b004989880f3b4a60e",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "冰菓",
+        "4K"
+      ],
+      "md5": "c2f1e525ae533fc413916c4255d34cf5"
+    },
+    {
+      "id": "vocaloid-divas",
+      "name": "初音未来 × 洛天依 · 桌面歌姬",
+      "description": "联动壁纸中心 4 组初音未来、重音与 4K 洛天依唱片机壁纸，覆盖《World is Mine》《千本桜》《メズマライザー》《权御天下》《霜雪千年》等 V 家名曲。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/vocaloid-divas.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/vocaloid-divas.drscene.json",
+      "size": 4075,
+      "sha256": "045be5804c201960925ed0f0ac97832180940600c345db36694228e7a07e1fd0",
+      "workCount": 1,
+      "sceneCount": 4,
+      "tags": [
+        "推荐",
+        "Vocaloid",
+        "初音未来",
+        "洛天依",
+        "合集"
+      ],
+      "md5": "1098442b00b2f0a49ca899cd30f74d0b"
+    },
+    {
+      "id": "toaru-academy-city",
+      "name": "某科学的超电磁炮 · 学园都市",
+      "description": "联动壁纸中心 4K《昼夜交替的学园都市》，收录《only my railgun》《LEVEL5-judgelight-》《sister's noise》《final phase》《PSI-missing》等炮姐/魔禁名曲。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/toaru-academy-city.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/toaru-academy-city.drscene.json",
+      "size": 1881,
+      "sha256": "1786616ea7c082f16fafb4151b8b2ce318475c7200e929655d17367cdb486763",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "动漫",
+        "超电磁炮",
+        "4K"
+      ],
+      "md5": "022d7ff33b79e1eb6a88e0a51c599761"
+    },
+    {
+      "id": "atri-my-dear-moments",
+      "name": "ATRI -My Dear Moments-",
+      "description": "联动壁纸中心 4K ATRI 壁纸，收录《光放て！》《Dear Moments》等《ATRI -My Dear Moments-》主题曲。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/atri-my-dear-moments.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/atri-my-dear-moments.drscene.json",
+      "size": 1461,
+      "sha256": "5972007083850c360dc25f138c88f76612d4f9b257b2aaf327eed85043ec436c",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "Galgame",
+        "ATRI",
+        "4K"
+      ],
+      "md5": "197cc2f5f687363063c83cf93982f396"
+    },
+    {
+      "id": "senren-banka",
+      "name": "千恋*万花 · 丛雨",
+      "description": "联动壁纸中心 2K 丛雨壁纸，收录《恋ひ恋ふ縁》《とおりゃんせ～甘美風来》等《千恋*万花》名曲。",
+      "author": "次元电台",
+      "version": "1.0.0",
+      "date": "2026-12-31",
+      "cover": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/covers/senren-banka.jpg",
+      "download": "https://raw.githubusercontent.com/DimensionalRadio/DimensionalRadio-ScenePacks/main/packages/senren-banka.drscene.json",
+      "size": 1343,
+      "sha256": "8262a7c4d1f603d6dd984d6d5c4fcc38282e180e57ffe0d7549c4d8776c02b37",
+      "workCount": 1,
+      "sceneCount": 1,
+      "tags": [
+        "Galgame",
+        "柚子社",
+        "千恋万花"
+      ],
+      "md5": "27fb241fa80b0ff471194ded49ccbe9e"
     }
   ]
 }

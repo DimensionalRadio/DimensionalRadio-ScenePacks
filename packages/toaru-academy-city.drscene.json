@@ -1,0 +1,69 @@
+{
+  "SchemaVersion": 1,
+  "Name": "某科学的超电磁炮 · 学园都市",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "联动壁纸中心 4K《昼夜交替的学园都市》，收录《only my railgun》《LEVEL5-judgelight-》《sister's noise》《final phase》《PSI-missing》等炮姐/魔禁名曲。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "某科学的超电磁炮",
+      "OriginalName": "とある科学の超電磁砲",
+      "Aliases": [
+        "超电磁炮",
+        "魔法禁书目录",
+        "学园都市"
+      ],
+      "Tracks": [
+        {
+          "Title": "only my railgun",
+          "Artist": "fripSide",
+          "Album": "only my railgun",
+          "Aliases": []
+        },
+        {
+          "Title": "LEVEL5-judgelight-",
+          "Artist": "fripSide",
+          "Album": "LEVEL5-judgelight-",
+          "Aliases": [
+            "LEVEL5 -judgelight-"
+          ]
+        },
+        {
+          "Title": "sister's noise",
+          "Artist": "fripSide",
+          "Album": "sister's noise",
+          "Aliases": []
+        },
+        {
+          "Title": "final phase",
+          "Artist": "fripSide",
+          "Album": "final phase",
+          "Aliases": []
+        },
+        {
+          "Title": "PSI-missing",
+          "Artist": "川田まみ",
+          "Album": "PSI-missing",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "昼夜交替的学园都市",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "wp:chuzhou-xueyuan-dushi",
+          "BoundTrackTitles": [
+            "only my railgun",
+            "LEVEL5-judgelight-",
+            "sister's noise",
+            "final phase",
+            "PSI-missing"
+          ]
+        }
+      ]
+    }
+  ]
+}

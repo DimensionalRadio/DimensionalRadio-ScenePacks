@@ -1,0 +1,48 @@
+{
+  "SchemaVersion": 1,
+  "Name": "Lycoris Recoil（莉可丽丝）",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "联动壁纸中心《Lycoris Recoil》交互式动态网页壁纸，绑定 OP《ALIVE》与 ED《花の塔》，背景随专辑主色自适应。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "Lycoris Recoil",
+      "OriginalName": "リコリス・リコイル",
+      "Aliases": [
+        "莉可丽丝",
+        "石蒜"
+      ],
+      "Tracks": [
+        {
+          "Title": "ALIVE",
+          "Artist": "ClariS",
+          "Album": "ALIVE",
+          "Aliases": []
+        },
+        {
+          "Title": "花の塔",
+          "Artist": "さユり",
+          "Album": "花の塔",
+          "Aliases": [
+            "花之塔",
+            "Hana no Tou"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "千束与泷奈 · 动态网页",
+          "ResourceType": "Web",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "wp:lycoris-recoil",
+          "BoundTrackTitles": [
+            "ALIVE",
+            "花の塔"
+          ]
+        }
+      ]
+    }
+  ]
+}

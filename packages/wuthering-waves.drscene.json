@@ -1,0 +1,79 @@
+{
+  "SchemaVersion": 1,
+  "Name": "鸣潮 · 今汐与共鸣者",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "联动壁纸中心 4K 今汐、绯雪与千咲 3 组场景，匹配《Saving Light》《Waking of a World》等鸣潮原声名曲。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "鸣潮",
+      "OriginalName": "Wuthering Waves",
+      "Aliases": [
+        "Wuthering Waves",
+        "今汐"
+      ],
+      "Tracks": [
+        {
+          "Title": "Saving Light",
+          "Artist": "鸣潮 / jixwang",
+          "Album": "鸣潮 OST",
+          "Aliases": [
+            "Waking of a World",
+            "今汐"
+          ]
+        },
+        {
+          "Title": "瑝珑",
+          "Artist": "鸣潮",
+          "Album": "鸣潮 OST",
+          "Aliases": [
+            "长离",
+            "绯雪"
+          ]
+        },
+        {
+          "Title": "黎那汐塔",
+          "Artist": "鸣潮",
+          "Album": "鸣潮 OST",
+          "Aliases": [
+            "千咲",
+            "Rinascita"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "今汐 · 岁主共鸣",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "wp:wuwa-jinhsi",
+          "BoundTrackTitles": [
+            "Saving Light"
+          ]
+        },
+        {
+          "Name": "绯雪 · 寒夜映月",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:wuwa-hiyuki",
+          "BoundTrackTitles": [
+            "瑝珑"
+          ]
+        },
+        {
+          "Name": "千咲 · 浮光掠影",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:wuwa-chisa",
+          "BoundTrackTitles": [
+            "黎那汐塔"
+          ]
+        }
+      ]
+    }
+  ]
+}

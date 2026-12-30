@@ -1,0 +1,76 @@
+{
+  "SchemaVersion": 1,
+  "Name": "凉宫春日的忧郁",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《God knows...》《ハレ晴レユカイ (晴天好心情)》《Lost my music》3 首 SOS 团经典名曲与专属演出场景。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "凉宫春日的忧郁",
+      "OriginalName": "涼宮ハルヒの憂鬱",
+      "Aliases": [
+        "凉宫春日",
+        "SOS团"
+      ],
+      "Tracks": [
+        {
+          "Title": "God knows...",
+          "Artist": "平野綾",
+          "Album": "Imaginary ENOZ featuring HARUHI",
+          "Aliases": [
+            "God knows"
+          ]
+        },
+        {
+          "Title": "ハレ晴レユカイ (晴天好心情)",
+          "Artist": "平野綾",
+          "Album": "クライマックス アニメ・ヒッツ",
+          "Aliases": [
+            "ハレ晴レユカイ",
+            "晴天好心情",
+            "Hare Hare Yukai"
+          ]
+        },
+        {
+          "Title": "Lost my music",
+          "Artist": "平野綾",
+          "Album": "Imaginary ENOZ featuring HARUHI",
+          "Aliases": []
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "学园祭 Live",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1BV4y1s7yp",
+          "BoundTrackTitles": [
+            "God knows..."
+          ]
+        },
+        {
+          "Name": "校园日常",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Xu2HYuEU3",
+          "BoundTrackTitles": [
+            "ハレ晴レユカイ (晴天好心情)"
+          ]
+        },
+        {
+          "Name": "夜间演出",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV17va2zdEuU",
+          "BoundTrackTitles": [
+            "Lost my music"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "SchemaVersion": 1,
+  "Name": "初音未来 × 洛天依 · 桌面歌姬",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "联动壁纸中心 4 组初音未来、重音与 4K 洛天依唱片机壁纸，覆盖《World is Mine》《千本桜》《メズマライザー》《权御天下》《霜雪千年》等 V 家名曲。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "初音未来 × 洛天依",
+      "OriginalName": "Vocaloid",
+      "Aliases": [
+        "初音未来",
+        "初音ミク",
+        "洛天依",
+        "Vocaloid"
+      ],
+      "Tracks": [
+        {
+          "Title": "ワールドイズマイン",
+          "Artist": "supercell / 初音ミク",
+          "Album": "supercell",
+          "Aliases": [
+            "World is Mine",
+            "世界第一公主殿下"
+          ]
+        },
+        {
+          "Title": "Tell Your World",
+          "Artist": "livetune / 初音ミク",
+          "Album": "Tell Your World",
+          "Aliases": []
+        },
+        {
+          "Title": "メルト",
+          "Artist": "supercell / 初音ミク",
+          "Album": "supercell",
+          "Aliases": [
+            "Melt",
+            "融化"
+          ]
+        },
+        {
+          "Title": "千本桜",
+          "Artist": "黒うさP / 初音ミク",
+          "Album": "千本桜",
+          "Aliases": [
+            "千本樱",
+            "Senbonzakura"
+          ]
+        },
+        {
+          "Title": "砂の惑星",
+          "Artist": "ハチ / 初音ミク",
+          "Album": "BOOTLEG",
+          "Aliases": [
+            "砂之行星",
+            "Sand Planet"
+          ]
+        },
+        {
+          "Title": "ゴーストルール",
+          "Artist": "DECO*27 / 初音ミク",
+          "Album": "GHOST",
+          "Aliases": [
+            "Ghost Rule",
+            "幽灵法则"
+          ]
+        },
+        {
+          "Title": "メズマライザー",
+          "Artist": "サツキ / 初音ミク / 重音テト",
+          "Album": "メズマライザー",
+          "Aliases": [
+            "Mesmerizer",
+            "催眠术"
+          ]
+        },
+        {
+          "Title": "权御天下",
+          "Artist": "洛天依 / 乌龟Sui",
+          "Album": "权御天下",
+          "Aliases": []
+        },
+        {
+          "Title": "霜雪千年",
+          "Artist": "洛天依 / 乐正绫",
+          "Album": "霜雪千年",
+          "Aliases": []
+        },
+        {
+          "Title": "达拉崩吧",
+          "Artist": "洛天依 / 言和 / ilem",
+          "Album": "达拉崩吧",
+          "Aliases": [
+            "普通DISCO"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "初音未来 · 播放器舞台",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "wp:miku-player",
+          "BoundTrackTitles": [
+            "ワールドイズマイン",
+            "Tell Your World",
+            "メルト"
+          ]
+        },
+        {
+          "Name": "初音未来 · 苍蓝幻境",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:miku-aniluoty",
+          "BoundTrackTitles": [
+            "千本桜",
+            "砂の惑星",
+            "ゴーストルール"
+          ]
+        },
+        {
+          "Name": "初音与重音 · 万圣狂想",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:miku-halloween",
+          "BoundTrackTitles": [
+            "メズマライザー"
+          ]
+        },
+        {
+          "Name": "洛天依 · 秋日唱片机",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:luotianyi-autumn",
+          "BoundTrackTitles": [
+            "权御天下",
+            "霜雪千年",
+            "达拉崩吧"
+          ]
+        }
+      ]
+    }
+  ]
+}

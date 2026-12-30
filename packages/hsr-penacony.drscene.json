@@ -1,0 +1,170 @@
+{
+  "SchemaVersion": 1,
+  "Name": "崩坏：星穹铁道 · 知更鸟与匹诺康尼",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《使一颗心免于哀伤》《希望有羽毛和翅膀》《在银河中孤独摇摆》《不眠之夜》《星间旅行》《水龙吟》官方 EP/OP/PV，并联动壁纸中心 4K 知更鸟与《在黎明升起时坠落》动态网页壁纸。",
+  "ExportedAt": "2026-12-31T04:21:15.861165+08:00",
+  "Works": [
+    {
+      "Name": "崩坏：星穹铁道",
+      "OriginalName": "Honkai: Star Rail",
+      "Aliases": [
+        "星穹铁道",
+        "崩铁",
+        "知更鸟",
+        "匹诺康尼"
+      ],
+      "Tracks": [
+        {
+          "Title": "使一颗心免于哀伤",
+          "Artist": "知更鸟 / HOYO-MiX / Chevy",
+          "Album": "空气蛹 INSIDE",
+          "Aliases": [
+            "If I Can Stop One Heart From Breaking"
+          ]
+        },
+        {
+          "Title": "希望有羽毛和翅膀",
+          "Artist": "知更鸟 / HOYO-MiX / Chevy",
+          "Album": "空气蛹 INSIDE",
+          "Aliases": [
+            "Hope Is the Thing With Feathers"
+          ]
+        },
+        {
+          "Title": "在银河中孤独摇摆",
+          "Artist": "知更鸟 / HOYO-MiX / Chevy",
+          "Album": "空气蛹 INSIDE",
+          "Aliases": [
+            "Sway to My Beat in Cosmos"
+          ]
+        },
+        {
+          "Title": "若我不曾见过太阳",
+          "Artist": "知更鸟 / HOYO-MiX / Chevy",
+          "Album": "空气蛹 INSIDE",
+          "Aliases": [
+            "Had I Not Seen the Sun"
+          ]
+        },
+        {
+          "Title": "不眠之夜",
+          "Artist": "张杰 / HOYO-MiX",
+          "Album": "不眠之夜",
+          "Aliases": [
+            "WHITE NIGHT"
+          ]
+        },
+        {
+          "Title": "水龙吟",
+          "Artist": "优素 / HOYO-MiX",
+          "Album": "水龙吟",
+          "Aliases": [
+            "Samudrartha"
+          ]
+        },
+        {
+          "Title": "在黎明升起时坠落",
+          "Artist": "HOYO-MiX",
+          "Album": "崩坏：星穹铁道 OST",
+          "Aliases": [
+            "野火",
+            "Wildfire"
+          ]
+        },
+        {
+          "Title": "星间旅行",
+          "Artist": "茶理理 / HOYO-MiX",
+          "Album": "星间旅行",
+          "Aliases": [
+            "Interstellar Journey",
+            "星际旅行"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "使一颗心免于哀伤（官方 EP）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV15x4y1i7m9",
+          "BoundTrackTitles": [
+            "使一颗心免于哀伤"
+          ]
+        },
+        {
+          "Name": "希望有羽毛和翅膀（官方 EP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Tf421m7iW",
+          "BoundTrackTitles": [
+            "希望有羽毛和翅膀"
+          ]
+        },
+        {
+          "Name": "在银河中孤独摇摆（完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Nz421m73G",
+          "BoundTrackTitles": [
+            "在银河中孤独摇摆"
+          ]
+        },
+        {
+          "Name": "不眠之夜（官方完整版 MV）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Se411Y7ZE",
+          "BoundTrackTitles": [
+            "不眠之夜"
+          ]
+        },
+        {
+          "Name": "星间旅行（官方 OP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1rh4y1n77f",
+          "BoundTrackTitles": [
+            "星间旅行"
+          ]
+        },
+        {
+          "Name": "水龙吟（官方 EP）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1EF411X7PF",
+          "BoundTrackTitles": [
+            "水龙吟"
+          ]
+        },
+        {
+          "Name": "知更鸟 · 4K 舞台",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:hsr-robin",
+          "BoundTrackTitles": [
+            "若我不曾见过太阳"
+          ]
+        },
+        {
+          "Name": "在黎明升起时坠落（网页）",
+          "ResourceType": "Web",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:hsr-dawn",
+          "BoundTrackTitles": [
+            "在黎明升起时坠落"
+          ]
+        }
+      ]
+    }
+  ]
+}

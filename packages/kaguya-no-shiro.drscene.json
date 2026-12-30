@@ -1,0 +1,40 @@
+{
+  "SchemaVersion": 1,
+  "Name": "輝夜の城で踊りたい",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "《LoveLive!》μ's 经典曲目《輝夜の城で踊りたい (欲于辉夜之城起舞)》专属单曲场景。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "輝夜の城で踊りたい",
+      "OriginalName": "輝夜の城で踊りたい",
+      "Aliases": [
+        "欲于辉夜之城起舞"
+      ],
+      "Tracks": [
+        {
+          "Title": "輝夜の城で踊りたい (欲于辉夜之城起舞)",
+          "Artist": "μ's",
+          "Album": "きっと青春が聞こえる",
+          "Aliases": [
+            "輝夜の城で踊りたい",
+            "欲于辉夜之城起舞"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "輝夜の城で踊りたい",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1Rv41167jd",
+          "BoundTrackTitles": [
+            "輝夜の城で踊りたい (欲于辉夜之城起舞)"
+          ]
+        }
+      ]
+    }
+  ]
+}

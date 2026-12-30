@@ -1,0 +1,154 @@
+{
+  "SchemaVersion": 1,
+  "Name": "原神 · 经典曲目与剧情 PV",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "收录《轻涟》《神女劈观》《未行之路》3 支原神官方完整版 MV/短片，并联动壁纸中心神里绫华、妮露、八重神子与珐露珊动态网页壁纸。",
+  "ExportedAt": "2026-12-31T04:21:15.861165+08:00",
+  "Works": [
+    {
+      "Name": "原神",
+      "OriginalName": "Genshin Impact",
+      "Aliases": [
+        "Genshin",
+        "HOYO-MiX"
+      ],
+      "Tracks": [
+        {
+          "Title": "轻涟",
+          "Artist": "HOYO-MiX / Cécilia Cara / 阿云嘎 / 尚雯婕",
+          "Album": "轻涟 La vaguelette",
+          "Aliases": [
+            "La vaguelette",
+            "轻涟 La vaguelette"
+          ]
+        },
+        {
+          "Title": "神女劈观",
+          "Artist": "杨扬 / HOYO-MiX",
+          "Album": "神女劈观·唤情",
+          "Aliases": [
+            "神女劈观·唤情",
+            "Devastation and Redemption"
+          ]
+        },
+        {
+          "Title": "白鹭归庭",
+          "Artist": "HOYO-MiX / 陈致逸",
+          "Album": "原神 OST",
+          "Aliases": [
+            "Kamisato Ayaka",
+            "华散之缘"
+          ]
+        },
+        {
+          "Title": "花神之舞",
+          "Artist": "HOYO-MiX / 陈致逸",
+          "Album": "原神 OST",
+          "Aliases": [
+            "Dance of Sabzeruz",
+            "皎洁之舞"
+          ]
+        },
+        {
+          "Title": "未行之路",
+          "Artist": "Aimer / 孙楠 / HOYO-MiX",
+          "Album": "未行之路",
+          "Aliases": [
+            "The Road Not Taken"
+          ]
+        },
+        {
+          "Title": "尘世闲游",
+          "Artist": "HOYO-MiX / 陈致逸",
+          "Album": "原神 OST",
+          "Aliases": [
+            "Rex Incognito",
+            "听书人"
+          ]
+        },
+        {
+          "Title": "知论派",
+          "Artist": "HOYO-MiX",
+          "Album": "原神 OST",
+          "Aliases": [
+            "Faruzan",
+            "珐露珊"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "轻涟（官方 EP MV）",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV17N411g7Ft",
+          "BoundTrackTitles": [
+            "轻涟"
+          ]
+        },
+        {
+          "Name": "神女劈观（官方剧情 PV）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1kS4y1T7kK",
+          "BoundTrackTitles": [
+            "神女劈观"
+          ]
+        },
+        {
+          "Name": "未行之路（官方动画短片）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1bD421G7hy",
+          "BoundTrackTitles": [
+            "未行之路"
+          ]
+        },
+        {
+          "Name": "神里绫华 · 雪街（4K）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:genshin-ayaka-snow",
+          "BoundTrackTitles": [
+            "白鹭归庭"
+          ]
+        },
+        {
+          "Name": "妮露 · 花神之舞（4K）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:genshin-nilou",
+          "BoundTrackTitles": [
+            "花神之舞"
+          ]
+        },
+        {
+          "Name": "八重神子 · 鸣神大社",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:genshin-yae",
+          "BoundTrackTitles": [
+            "尘世闲游"
+          ]
+        },
+        {
+          "Name": "珐露珊 · 机巧流光（网页）",
+          "ResourceType": "Web",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "wp:genshin-faruzan",
+          "BoundTrackTitles": [
+            "知论派"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "SchemaVersion": 1,
+  "Name": "冰菓 · 古典部日常",
+  "Author": "次元电台",
+  "Version": "1.0.0",
+  "Description": "联动壁纸中心 4K 千反田爱瑠壁纸，收录《優しさの理由》《まどろみの約束》《未完成ストライド》《君にまつわるミステリー》4 首 OP/ED。",
+  "ExportedAt": "2026-12-31T04:15:49.439235+08:00",
+  "Works": [
+    {
+      "Name": "冰菓",
+      "OriginalName": "氷菓",
+      "Aliases": [
+        "氷菓",
+        "Hyouka",
+        "千反田爱瑠"
+      ],
+      "Tracks": [
+        {
+          "Title": "優しさの理由",
+          "Artist": "ChouCho",
+          "Album": "優しさの理由",
+          "Aliases": [
+            "温柔的理由"
+          ]
+        },
+        {
+          "Title": "まどろみの約束",
+          "Artist": "千反田える / 伊原摩耶花",
+          "Album": "まどろみの約束",
+          "Aliases": [
+            "假寐的约定"
+          ]
+        },
+        {
+          "Title": "未完成ストライド",
+          "Artist": "こだまさおり",
+          "Album": "未完成ストライド",
+          "Aliases": [
+            "未完成的步伐"
+          ]
+        },
+        {
+          "Title": "君にまつわるミステリー",
+          "Artist": "千反田える / 伊原摩耶花",
+          "Album": "君にまつわるミステリー",
+          "Aliases": [
+            "关于你的谜团"
+          ]
+        }
+      ],
+      "Scenes": [
+        {
+          "Name": "千反田爱瑠 · 4K",
+          "ResourceType": "Video",
+          "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "wp:chitanda-eru",
+          "BoundTrackTitles": [
+            "優しさの理由",
+            "まどろみの約束",
+            "未完成ストライド",
+            "君にまつわるミステリー"
+          ]
+        }
+      ]
+    }
+  ]
+}
