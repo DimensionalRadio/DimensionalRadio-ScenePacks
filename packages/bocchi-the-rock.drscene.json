@@ -3,8 +3,8 @@
   "Name": "孤独摇滚！",
   "Author": "次元电台",
   "Version": "1.0.0",
-  "Description": "收录结束乐队名曲《ギターと孤独と蒼い惑星 (吉他与孤独与蓝色星球)》完整版 Live AMV（PCS Studio）。",
-  "ExportedAt": "2026-12-31T05:01:32.357821+08:00",
+  "Description": "收录结束乐队《青春コンプレックス》《ギターと孤独と蒼い惑星》《あのバンド》《星座になれたら》《忘れてやらない》《カラカラ》《転がる岩、君に朝が降る》《小さな海》8 首完整版官方 MV 与 Live 场景。",
+  "ExportedAt": "2026-12-31T05:41:40.521183+08:00",
   "Works": [
     {
       "Name": "孤独摇滚！",
@@ -12,9 +12,19 @@
       "Aliases": [
         "孤独摇滚",
         "结束乐队",
+        "結束バンド",
         "Bocchi the Rock"
       ],
       "Tracks": [
+        {
+          "Title": "青春コンプレックス",
+          "Artist": "結束バンド",
+          "Album": "結束バンド",
+          "Aliases": [
+            "青春症候群",
+            "Seishun Complex"
+          ]
+        },
         {
           "Title": "ギターと孤独と蒼い惑星",
           "Artist": "結束バンド",
@@ -23,17 +33,143 @@
             "吉他与孤独与蓝色星球",
             "Guitar, Loneliness and Blue Planet"
           ]
+        },
+        {
+          "Title": "あのバンド",
+          "Artist": "結束バンド",
+          "Album": "結束バンド",
+          "Aliases": [
+            "那个乐队",
+            "That Band"
+          ]
+        },
+        {
+          "Title": "星座になれたら",
+          "Artist": "結束バンド",
+          "Album": "結束バンド",
+          "Aliases": [
+            "若能化作星座",
+            "If I Could Be a Constellation"
+          ]
+        },
+        {
+          "Title": "忘れてやらない",
+          "Artist": "結束バンド",
+          "Album": "結束バンド",
+          "Aliases": [
+            "绝不忘记",
+            "绝不会忘记",
+            "Never Forget"
+          ]
+        },
+        {
+          "Title": "カラカラ",
+          "Artist": "結束バンド",
+          "Album": "結束バンド",
+          "Aliases": [
+            "卡拉卡拉",
+            "Karakara"
+          ]
+        },
+        {
+          "Title": "転がる岩、君に朝が降る",
+          "Artist": "結束バンド",
+          "Album": "結束バンド",
+          "Aliases": [
+            "滚石、晨光降临于你",
+            "翻转岩石，晨光洒落你身",
+            "Rockn' Roll, Morning Light Falls on You"
+          ]
+        },
+        {
+          "Title": "小さな海",
+          "Artist": "結束バンド",
+          "Album": "結束バンド",
+          "Aliases": [
+            "小小的大海",
+            "Little Sea"
+          ]
         }
       ],
       "Scenes": [
         {
-          "Name": "吉他与孤独与蓝色星球（Live）",
+          "Name": "青春コンプレックス（OP 完整版）",
           "ResourceType": "Video",
           "IsDefault": true,
+          "IsEnabled": true,
+          "SourceRef": "BV1g24y1n7az",
+          "BoundTrackTitles": [
+            "青春コンプレックス"
+          ]
+        },
+        {
+          "Name": "吉他与孤独与蓝色星球（Live）",
+          "ResourceType": "Video",
+          "IsDefault": false,
           "IsEnabled": true,
           "SourceRef": "BV1Eg411n738",
           "BoundTrackTitles": [
             "ギターと孤独と蒼い惑星"
+          ]
+        },
+        {
+          "Name": "那个乐队（官方 MV）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1v24y1C735",
+          "BoundTrackTitles": [
+            "あのバンド"
+          ]
+        },
+        {
+          "Name": "若能化作星座（官方 MV）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1u8411H7yA",
+          "BoundTrackTitles": [
+            "星座になれたら"
+          ]
+        },
+        {
+          "Name": "绝不会忘记（官方 MV）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1pM41117Yr",
+          "BoundTrackTitles": [
+            "忘れてやらない"
+          ]
+        },
+        {
+          "Name": "カラカラ（ED2 完整版）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1ae4y127K5",
+          "BoundTrackTitles": [
+            "カラカラ"
+          ]
+        },
+        {
+          "Name": "転がる岩、君に朝が降る（ED4）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1nV4y1w74h",
+          "BoundTrackTitles": [
+            "転がる岩、君に朝が降る"
+          ]
+        },
+        {
+          "Name": "小さな海（后藤一里角色曲）",
+          "ResourceType": "Video",
+          "IsDefault": false,
+          "IsEnabled": true,
+          "SourceRef": "BV1Yh411V7Mb",
+          "BoundTrackTitles": [
+            "小さな海"
           ]
         }
       ]
